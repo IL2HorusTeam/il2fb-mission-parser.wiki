@@ -1,5 +1,5 @@
 ***
-**MAIN - The set of key parameters of the mission.**
+**The set of key parameters of the mission.**
 ***
 Section can contain the following settings:
 * **MAP** - Map, which will be held mission.
