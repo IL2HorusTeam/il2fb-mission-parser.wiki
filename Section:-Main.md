@@ -14,7 +14,7 @@
   army 1
   playerNum 0
 ```
-_**Description of the parameters:**_
+**_Description of the parameters:_**
 * **MAP** - Map, which will be held mission.
 * **TIME** - The time of day on the map during mission start.
 * **TIMECONSTANT** - Fixed time of day.
@@ -25,7 +25,7 @@ _**Description of the parameters:**_
 * **army** - The color of the army(red or blue). Used in the offline mode
 * **playerNum** - Unknown option.
 
-_The result of the evaluation section:_
+**_The result of the evaluation section:_**
 ```
 dict{
     'loader': 'Moscow/sload.ini',
