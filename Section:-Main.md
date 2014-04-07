@@ -1,7 +1,7 @@
 ***
 **The set of key parameters of the mission.**
 ***
-The format of the description in the mission file:
+_The format of the description in the mission file:_
 ```
 [MAIN]
   MAP Kuban/load.ini
@@ -24,3 +24,18 @@ _Description of the parameters:_
 * **player** - The option that describes the configuration of the aircraft or flight player. Used in the offline mode
 * **army** - The color of the army(red or blue). Used in the offline mode
 * **playerNum** - Unknown option.
+
+_The result of the evaluation section:_
+```
+dict{
+    'loader': 'Moscow/sload.ini',
+    'time': datetime.time(11, 45),
+    'fixed_time': True,
+    'fixed_weapon': True,
+    'weather_type': 'clear',
+    'clouds_height': 1500,
+    'player_regiment': "fiLLv24fi00",
+    'army': 'red',
+    'player_num': '0',
+}
+```
