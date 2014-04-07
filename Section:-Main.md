@@ -1,8 +1,5 @@
-### The file structure mission descriptions and the parsing of the parameters contained in it.
 ***
-
 **MAIN - The set of key parameters of the mission.**
-
 ***
 Section can contain the following settings:
 * _MAP_ - Map, which will be held mission.
