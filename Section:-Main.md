@@ -1,6 +1,7 @@
 ***
 **The set of key parameters of the mission.**
 ***
+The format of the description in the mission file:
 ```
 [MAIN]
   MAP Kuban/load.ini
@@ -9,6 +10,7 @@
   WEAPONSCONSTANT 1
   CloudType 6
   CloudHeight 1000.0
+  player fiLLv24fi00
   army 1
   playerNum 0
 ```
