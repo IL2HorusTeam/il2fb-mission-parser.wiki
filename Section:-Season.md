@@ -1,5 +1,5 @@
 ***
-**SEASON - Date mission.**
+**Date mission.**
 
 ***
 **_The format of the description in the mission file:_**
