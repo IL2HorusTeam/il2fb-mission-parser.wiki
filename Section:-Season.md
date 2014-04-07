@@ -5,9 +5,9 @@
 **_The format of the description in the mission file:_**
 ```
 [SEASON]
-  Year 1940
-  Month 6
-  Day 15
+  Year 1942
+  Month 8
+  Day 25
 ```
 ***
 **_Description of the parameters:_**
