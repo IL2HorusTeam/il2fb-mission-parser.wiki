@@ -1,5 +1,5 @@
 ***
-**The set of key parameters of the mission.**
+## The set of key parameters of the mission.
 ***
 _The format of the description in the mission file:_
 ```
