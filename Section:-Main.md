@@ -12,7 +12,7 @@
   army 1
   playerNum 0
 ```
-Section can contain the following settings:
+_Description of the parameters:_
 * **MAP** - Map, which will be held mission.
 * **TIME** - The time of day on the map during mission start.
 * **TIMECONSTANT** - Fixed time of day.
