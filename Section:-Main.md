@@ -14,7 +14,7 @@
   army 1
   playerNum 0
 ```
-_Description of the parameters:_
+_**Description of the parameters:**_
 * **MAP** - Map, which will be held mission.
 * **TIME** - The time of day on the map during mission start.
 * **TIMECONSTANT** - Fixed time of day.
