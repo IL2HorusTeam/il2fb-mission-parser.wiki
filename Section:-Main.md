@@ -11,3 +11,15 @@ Section can contain the following settings:
 * **player** - The option that describes the configuration of the aircraft or flight player. Used in the offline mode
 * **army** - The color of the army(red or blue). Used in the offline mode
 * **playerNum** - Unknown option.
+
+```
+[MAIN]
+  MAP Kuban/load.ini
+  TIME 12.0
+  TIMECONSTANT 1
+  WEAPONSCONSTANT 1
+  CloudType 6
+  CloudHeight 1000.0
+  army 1
+  playerNum 0
+```
