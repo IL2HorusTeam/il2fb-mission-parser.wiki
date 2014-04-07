@@ -14,8 +14,8 @@
 * **Year** - Year mission
 * **Month** - Month mission
 * **Day** - Day mission
-***
 
+***
 **_The result of the evaluation section:_**
 ```
 dict{
