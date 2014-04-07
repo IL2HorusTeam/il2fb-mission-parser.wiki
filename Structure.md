@@ -1,7 +1,7 @@
 ### The file structure mission descriptions and the parsing of the parameters contained in it.
 ***
 
-**[MAIN] - The set of key parameters of the mission.**
+**MAIN - The set of key parameters of the mission.**
 
 ***
 Section can contain the following settings:
@@ -16,11 +16,10 @@ Section can contain the following settings:
 * _playerNum_ - Unknown option.
 
 ***
-**Section [SEASON]**
+**SEASON - Date mission.**
 
 ***
-Date mission.
 Section can contain the following settings:
-* Year - Year mission
-* Month - Month mission
-* Day - Day mission
+* **Year** - Year mission
+* **Month** - Month mission
+* **Day** - Day mission
