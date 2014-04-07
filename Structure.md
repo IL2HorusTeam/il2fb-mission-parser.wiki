@@ -14,14 +14,3 @@ Section can contain the following settings:
 * _player_ - The option that describes the configuration of the aircraft or flight player. Used in the offline mode
 * _army_ - The color of the army(red or blue). Used in the offline mode
 * _playerNum_ - Unknown option.
-
-***
-**SEASON - Date mission.**
-
-***
-Section can contain the following settings:
-* **Year** - Year mission
-* **Month** - Month mission
-* **Day** - Day mission
-
-Return format: datetime.date(Year, Month, Day)
