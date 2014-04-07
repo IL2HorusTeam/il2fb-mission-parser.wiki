@@ -14,6 +14,7 @@
   army 1
   playerNum 0
 ```
+***
 **_Description of the parameters:_**
 * **MAP** - Map, which will be held mission.
 * **TIME** - The time of day on the map during mission start.
@@ -24,7 +25,7 @@
 * **player** - The option that describes the configuration of the aircraft or flight player. Used in the offline mode
 * **army** - The color of the army(red or blue). Used in the offline mode
 * **playerNum** - Unknown option.
-
+***
 **_The result of the evaluation section:_**
 ```
 dict{
