@@ -1,9 +1,6 @@
 ### The file structure mission descriptions and the parsing of the parameters contained in it.
 ***
 
-***
-
-
 **Section [MAIN]**
 
 ***
