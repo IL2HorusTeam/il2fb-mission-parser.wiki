@@ -25,7 +25,9 @@
 * **player** - The option that describes the configuration of the aircraft or flight player. Used in the offline mode
 * **army** - The color of the army(red or blue). Used in the offline mode
 * **playerNum** - Unknown option.
+
 ***
+
 **_The result of the evaluation section:_**
 ```
 dict{
