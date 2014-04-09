@@ -69,18 +69,51 @@
 разведчики могут обнаруживать наземные объекты противника; 
 
 * **MDS_Radar_ScoutCompleteRecon** - Только самолеты-разведчики могут выполнять задачу "разведка";
+
+* **MDS_Misc_DisableAIRadioChatter** - _Радиомолчание для ИИ_: отключает голосовые и текстовые сообщения, передаваемые по радио в сетевом режиме "дуэль". Функция может моделировать сценарии раннего периода войны, когда например Советские самолеты не имели радиостанций на борту; 
+
+* **MDS_Misc_DespawnAIPlanesAfterLanding** - _Убирать ИИ-самолеты после посадки_: когда самолеты, под управлением компьютера приземляются и подъезжают к месту стоянки, они будут исчезать с карты, высвобождая тем самым ресурсы игры. Так же не будут мешать остальным игрокам; 
+
+* **MDS_Misc_HidePlayersCountOnHomeBase** - _Скрывать кол-во игроков на базе в брифинге_: если включена эта опция, то количество игроков, располагающихся на каждой базе, на карте в брифинге будет скрыто;
+
+* **MDS_Misc_BombsCat1_CratersVisibilityMultiplier** - Время исчезновения воронок от бомб до 100 кг., пушек, ракет;
+
+* **MDS_Misc_BombsCat2_CratersVisibilityMultiplier** - Время исчезновения воронок от бомб от 100 до 1000 кг., торпед;
+
+* **MDS_Misc_BombsCat3_CratersVisibilityMultiplier** - Время исчезновения воронок от бомб свыше 1000 кг.
 ***
-**_The result of the evaluation section:_**
+**_Результат работы парсера секции "MDS"_**
 ```
 dict{
-    'respawn_time': {
-        'ship': {
-            'big': 1800,
-            'small': 1800,
-        },
-        'balloon': 1800,
-        'artillery': 1800,
-        'searchlight': 1800,
-    },
+    'radar': {
+        'advance_mode': False,
+        'vectoring': False,
+        'ships': {
+             'big': {
+                 'max_range': 100,
+                 'min_height': 100,
+                 'max_height': 5000,
+             },
+             'small': {
+                 'max_range': 25,
+                 'min_height': 0,
+                 'max_height': 2000,
+             },
+         },
+         'scouts': {
+             'treat_as_radar': False,
+             'max_range': 2,
+         },
+     },
+     'ai': {
+         'no_radio_chatter': True,
+         'hide_planes_after_landing': True,
+     },
+     'bomb_crater_visibility_muptipliers': {
+         'le_100kg': 1.0,
+         'le_1000kg': 1.0,
+         'gt_1000kg': 1.0,
+     },
+     'no_players_count_on_home_base': False,
 }
 ```
