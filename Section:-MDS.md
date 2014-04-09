@@ -1,8 +1,8 @@
 ***
-**Respawn time objects in seconds.**
+**Параметры сетевой игры в режиме "дуэль" с участием подвижных объектов под управлением компьютера.**
 
 ***
-**_The format of the description in the mission file:_**
+**_Описание параметров секции "MDS" в файле *.mis:_**
 ```
 [MDS]
   MDS_Radar_SetRadarToAdvanceMode 1
@@ -58,7 +58,7 @@
 
 * **MDS_Radar_ShipSmallRadar_MaxHeight** - Максимальная высота обнаружения воздушной  цели малыми кораблями;
 
-* **MDS_Radar_ScoutsAsRadar**
+* **MDS_Radar_ScoutsAsRadar** - 
 ***
 **_The result of the evaluation section:_**
 ```
