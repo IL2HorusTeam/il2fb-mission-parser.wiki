@@ -5,8 +5,11 @@
 **_The format of the description in the mission file:_**
 ```
 [MDS]
-  MDS_Radar_SetRadarToAdvanceMode 0
-  MDS_Radar_DisableVectoring 1
+  MDS_Radar_SetRadarToAdvanceMode 1
+  MDS_Radar_RefreshInterval 0
+  MDS_Radar_DisableVectoring 0
+  MDS_Radar_EnableTowerCommunications 1
+  MDS_Radar_ShipsAsRadar 0
   MDS_Radar_ShipRadar_MaxRange 100
   MDS_Radar_ShipRadar_MinHeight 100
   MDS_Radar_ShipRadar_MaxHeight 5000
@@ -15,7 +18,11 @@
   MDS_Radar_ShipSmallRadar_MaxHeight 2000
   MDS_Radar_ScoutsAsRadar 0
   MDS_Radar_ScoutRadar_MaxRange 2
-  MDS_Misc_DisableAIRadioChatter 1
+  MDS_Radar_ScoutRadar_DeltaHeight 1500
+  MDS_Radar_HideUnpopulatedAirstripsFromMinimap 0
+  MDS_Radar_ScoutGroundObjects_Alpha 5
+  MDS_Radar_ScoutCompleteRecon 0
+  MDS_Misc_DisableAIRadioChatter 0
   MDS_Misc_DespawnAIPlanesAfterLanding 1
   MDS_Misc_HidePlayersCountOnHomeBase 0
   MDS_Misc_BombsCat1_CratersVisibilityMultiplier 1.0
@@ -24,7 +31,7 @@
 ```
 ***
 **_Description of the parameters:_**
-* **Bigship** - Respawn time big ships
+* **MDS_Radar_SetRadarToAdvanceMode** - Разведка, расширенный режим: если эта опция включена, то ВСЕ объекты-разведчики будут показывать только те самолеты, которые находятся внутри их зоны обнаружения по радиусу и по высоте. Параметры радиуса обнаружения устанавливаются для каждой Базы индивидуально, на вкладке "Разведка Базы". Если функция не задействована (не стоит "галочка"), то сторона пользователя сможет видеть маркеры объектов так далеко, на сколько позволяет хотя бы один установленный (действующий) радар. 
 * **Ship** - Raspawn time small ships
 * **Aeroanchored** - Respawn time balloon
 * **Artillery** - Respawn time artillery
