@@ -1,1 +1,14 @@
-Welcome to the il2ds-mis-parser wiki!
+### Welcome to the il2ds-mis-parser wiki!
+
+This wiki provides some information about the project. It has pages in English and in Russian.
+
+> **Note**: Please, [read the docs](http://il-2-ds-missions-parser.readthedocs.org/en/latest/index.html) to get full information in English.
+
+Contents:
+
+1. [[Section: Main]]
+1. [[Section: Season]]
+1. [[Section: Weather]]
+1. [[Section: RespawnTime]]
+1. [[Section: MDS and MDS_Scouts_]]
+1. [[Section: Chiefs and Chief_Road]]
