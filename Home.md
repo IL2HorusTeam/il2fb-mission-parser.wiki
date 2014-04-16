@@ -2,7 +2,7 @@
 
 This wiki provides some information about the project. It has pages in English and in Russian.
 
-> **Note**: Please, [read the docs](http://il-2-ds-missions-parser.readthedocs.org/en/latest/index.html) to get full information in English.
+> **Note**: Please, [read the docs](http://il-2-missions-parser.readthedocs.org/en/latest/index.html) to get full information in English.
 
 Contents:
 
