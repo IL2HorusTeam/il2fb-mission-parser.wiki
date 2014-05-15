@@ -20,4 +20,5 @@ Contents:
 1. [[Секция 'Season']]
 1. [[Секция 'Weather']]
 1. [[Секция 'RespawnTime']]
+1. [[Секция 'MDS and MDS_Scouts_']]
 1. [[Секция 'NStationary']]
