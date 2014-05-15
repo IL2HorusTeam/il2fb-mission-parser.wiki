@@ -1,4 +1,4 @@
-### Welcome to the il2ds-mis-parser wiki!
+### Welcome to the il2-mis-parser wiki!
 
 This wiki provides some information about the project. It has pages in English and in Russian.
 
