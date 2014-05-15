@@ -5,11 +5,11 @@
 **_The format of the description in the mission file:_**
 ```
 [RespawnTime]
-  Bigship 1800
-  Ship 1800
-  Aeroanchored 1800
-  Artillery 1800
-  Searchlight 1800
+  Bigship 1000000
+  Ship 1000000
+  Aeroanchored 1000000
+  Artillery 1000000
+  Searchlight 1000000
 ```
 ***
 **_Description of the parameters:_**
@@ -25,12 +25,12 @@
 dict{
     'respawn_time': {
         'ship': {
-            'big': 1800,
-            'small': 1800,
+            'big': 1000000,
+            'small': 1000000,
         },
-        'balloon': 1800,
-        'artillery': 1800,
-        'searchlight': 1800,
+        'balloon': 1000000,
+        'artillery': 1000000,
+        'searchlight': 1000000,
     },
 }
 ```
