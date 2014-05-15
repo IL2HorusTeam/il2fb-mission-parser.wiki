@@ -23,6 +23,7 @@ Contents:
 1. [[Section: StaticCamera]]
 1. [[Section: FrontMarker]]
 1. [[Section: Rocket]]
+1. [[Section: Wing]]
 
 ***
 Содержание:
@@ -44,3 +45,4 @@ Contents:
 1. [[Секция: StaticCamera]]
 1. [[Секция: FrontMarker]]
 1. [[Секция: Rocket]]
+1. [[Секция: Wing]]
