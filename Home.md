@@ -13,6 +13,7 @@ Contents:
 1. [[Section: MDS and MDS_Scouts_]]
 1. [[Section: Chiefs and Chief_Road]]
 1. [[Section: NStationary]]
+1. [[Section: Buildings]]
 
 ***
 Содержание:
@@ -24,3 +25,4 @@ Contents:
 1. [[Секция 'MDS and MDS_Scouts_']]
 1. [[Секция 'Chiefs and Chief_Road']]
 1. [[Секция 'NStationary']]
+1. [[Секция 'Buildings']]
