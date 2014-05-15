@@ -19,6 +19,7 @@ Contents:
 1. [[Section: Target]]
 1. [[Section: BornPlace]]
 1. [[Section: BornPlace*]]
+1. [[Section: BornPlaceCountries*]]
 
 ***
 Содержание:
@@ -36,3 +37,4 @@ Contents:
 1. [[Секция: Target]]
 1. [[Секция: BornPlace]]
 1. [[Секция: BornPlace*]]
+1. [[Секция: BornPlaceCountries*]]
