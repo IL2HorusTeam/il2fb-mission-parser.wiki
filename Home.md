@@ -14,6 +14,7 @@ Contents:
 1. [[Section: Chiefs and Chief_Road]]
 1. [[Section: NStationary]]
 1. [[Section: Buildings]]
+1. [[Section: Target]]
 
 ***
 Содержание:
@@ -26,3 +27,4 @@ Contents:
 1. [[Секция: Chiefs and Chief_Road]]
 1. [[Секция: NStationary]]
 1. [[Секция: Buildings]]
+1. [[Секция: Target]]
