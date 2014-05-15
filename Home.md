@@ -18,6 +18,7 @@ Contents:
 1. [[Section: Buildings]]
 1. [[Section: Target]]
 1. [[Section: BornPlace]]
+1. [[Section: BornPlace*]]
 
 ***
 Содержание:
@@ -34,3 +35,4 @@ Contents:
 1. [[Секция: Buildings]]
 1. [[Секция: Target]]
 1. [[Секция: BornPlace]]
+1. [[Секция: BornPlace*]]
