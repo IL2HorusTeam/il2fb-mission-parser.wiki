@@ -18,4 +18,5 @@ Contents:
 
 1. [[Секция 'MAIN']]
 1. [[Секция 'Season']]
+1. [[Секция 'Weather']]
 1. [[Секция 'NStationary']]
