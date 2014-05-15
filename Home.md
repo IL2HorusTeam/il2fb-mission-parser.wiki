@@ -21,6 +21,7 @@ Contents:
 1. [[Section: BornPlace*]]
 1. [[Section: BornPlaceCountries*]]
 1. [[Section: StaticCamera]]
+1. [[Section: FrontMarker]]
 
 ***
 Содержание:
@@ -40,3 +41,4 @@ Contents:
 1. [[Секция: BornPlace*]]
 1. [[Секция: BornPlaceCountries*]]
 1. [[Секция: StaticCamera]]
+1. [[Секция: FrontMarker]]
