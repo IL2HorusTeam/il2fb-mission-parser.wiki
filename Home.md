@@ -12,4 +12,6 @@ Contents:
 1. [[Section: RespawnTime]]
 1. [[Section: MDS and MDS_Scouts_]]
 1. [[Section: Chiefs and Chief_Road]]
-1. [[Section: NStationary]]
+
+Содержание:
+1. [[Секция 'NStationary']]
