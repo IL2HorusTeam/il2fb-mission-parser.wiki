@@ -4,12 +4,12 @@
 **_The format of the description in the mission file:_**
 ```
 [MAIN]
-  MAP Kuban/load.ini
-  TIME 12.0
+  MAP Moscow/sload.ini
+  TIME 11.75
   TIMECONSTANT 1
   WEAPONSCONSTANT 1
-  CloudType 6
-  CloudHeight 1000.0
+  CloudType 1
+  CloudHeight 1500.0
   player fiLLv24fi00
   army 1
   playerNum 0
@@ -24,7 +24,7 @@
 * **CloudHeight** - The lower bound of clouds.
 * **player** - The option that describes the configuration of the aircraft or flight player. Used in the offline mode
 * **army** - The color of the army(red or blue). Used in the offline mode
-* **playerNum** - Unknown option.
+* **playerNum** - Parameter is only used in the online mode and contains the sequence number of the aircraft in the chain on which the player will undergo the company;
 
 ***
 
@@ -32,13 +32,17 @@
 ```
 dict{
     'loader': 'Moscow/sload.ini',
-    'time': datetime.time(11, 45),
-    'fixed_time': True,
-    'fixed_weapon': True,
-    'weather_type': 'clear',
+    'time': {
+        'value': datetime.time(11, 45),
+        'is_fixed': True,
+    },
+    'fixed_loadout': True,
+    'weather_type': 'good',
     'clouds_height': 1500,
-    'player_regiment': "fiLLv24fi00",
-    'army': 'red',
-    'player_num': '0',
+    'player': {
+        'army': 'red',
+        'regiment': "fiLLv24fi00",
+        'number': 0,
+    },
 }
 ```
