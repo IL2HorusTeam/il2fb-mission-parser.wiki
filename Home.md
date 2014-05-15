@@ -18,11 +18,11 @@ Contents:
 ***
 Содержание:
 
-1. [[Секция 'MAIN']]
-1. [[Секция 'Season']]
-1. [[Секция 'Weather']]
-1. [[Секция 'RespawnTime']]
-1. [[Секция 'MDS and MDS_Scouts_']]
-1. [[Секция 'Chiefs and Chief_Road']]
-1. [[Секция 'NStationary']]
-1. [[Секция 'Buildings']]
+1. [[Секция: MAIN]]
+1. [[Секция: Season]]
+1. [[Секция: Weather]]
+1. [[Секция: RespawnTime]]
+1. [[Секция: MDS and MDS_Scouts_]]
+1. [[Секция: Chiefs and Chief_Road]]
+1. [[Секция: NStationary]]
+1. [[Секция: Buildings]]
