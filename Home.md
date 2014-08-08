@@ -14,7 +14,7 @@ This wiki provides some information about the project in Russian.
 
 ### Содержание:
 
-1. [[Секция: MAIN]]
+1. [[Секция MAIN]]
 1. [[Секция: Season]]
 1. [[Секция: Weather]]
 1. [[Секция: RespawnTime]]
