@@ -1,4 +1,4 @@
-### Welcome to the `il2fb-mission-parser` wiki!
+### `il2fb-mission-parser` wiki
 
 This wiki provides some information about the project in Russian.
 
@@ -6,7 +6,7 @@ This wiki provides some information about the project in Russian.
 
 ***
 
-### Добро пожаловать на Вики проекта `il2fb-mission-parser`!
+### Вики проекта `il2fb-mission-parser`
 
 Эта Вики содержит некоторую информацию о проекте на русском языке.
 
