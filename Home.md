@@ -1,31 +1,8 @@
 ### Welcome to the il2-mis-parser wiki!
 
-This wiki provides some information about the project. There are pages in **English** and in **Russian**.
+This wiki provides some information about the project in **Russian**.
 
-> **Note**: Please, [read the docs](http://il-2-missions-parser.readthedocs.org/en/latest/) to get full information in English.
-
-### Contents:
-
-1. [[Section: Main]]
-1. [[Section: Season]]
-1. [[Section: Weather]]
-1. [[Section: RespawnTime]]
-1. [[Section: MDS]]
-1. [[Section: MDS_Scouts]]
-1. [[Section: Chiefs]]
-1. [[Section: Chief_Road]]
-1. [[Section: NStationary]]
-1. [[Section: Buildings]]
-1. [[Section: Target]]
-1. [[Section: BornPlace]]
-1. [[Section: BornPlace*]]
-1. [[Section: BornPlaceCountries*]]
-1. [[Section: StaticCamera]]
-1. [[Section: FrontMarker]]
-1. [[Section: Rocket]]
-1. [[Section: Wing]]
-
-***
+> **Note**: Please, [read the docs](http://il-2-missions-parser.readthedocs.org/en/latest/) to get full information in **English**.
 
 ### Содержание:
 
