@@ -1,10 +1,10 @@
 ### Welcome to the il2-mis-parser wiki!
 
-This wiki provides some information about the project. It has pages in English and in Russian.
+This wiki provides some information about the project. There are pages in **English** and in **Russian**.
 
-> **Note**: Please, [read the docs](http://il-2-missions-parser.readthedocs.org/en/latest/index.html) to get full information in English.
+> **Note**: Please, [read the docs](http://il-2-missions-parser.readthedocs.org/en/latest/) to get full information in English.
 
-Contents:
+### Contents:
 
 1. [[Section: Main]]
 1. [[Section: Season]]
@@ -26,7 +26,8 @@ Contents:
 1. [[Section: Wing]]
 
 ***
-Содержание:
+
+### Содержание:
 
 1. [[Секция: MAIN]]
 1. [[Секция: Season]]
