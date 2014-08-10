@@ -1,3 +1,5 @@
+    **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/season.html>`_
+
 ***
 **Параметры секции определяют дату миссии.**
 
