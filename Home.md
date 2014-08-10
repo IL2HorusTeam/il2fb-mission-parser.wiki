@@ -15,10 +15,10 @@ This wiki provides some information about the project in Russian.
 ### Содержание:
 
 1. [[Секция MAIN]]
-1. [[Секция: Season]]
-1. [[Секция: Weather]]
+1. [[Секция Season]]
+1. [[Секция Weather]]
+1. [[Секция MDS]]
 1. [[Секция: RespawnTime]]
-1. [[Секция: MDS]]
 1. [[Секция: MDS_Scouts]]
 1. [[Секция: Chiefs]]
 1. [[Секция: Chief_Road]]
