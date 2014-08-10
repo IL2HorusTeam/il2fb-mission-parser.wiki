@@ -1,33 +1,57 @@
-***
-**Секция описывает погодные условия во время миссии**
+    **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/weather.html>`_
 
-***
-**_Формат описания параметров в файле миссии:_**
-```
-[WEATHER]
-  WindDirection 120.0
-  WindSpeed 3.0
-  Gust 0
-  Turbulence 0
-```
-***
-**_Описание параметров:_**
-* _WindDirection_ - Направление ветра;
-* _WindSpeed_ - Скорость ветра;
-* _Gust_ - Интенсивность порывов ветра;
-* _Turbulence_ - Турбулентность;
+Класс ``il2fb.parsers.mission.parsers.WeatherParser` отвечает за разбор секции ``WEATHER``. Она описывает дополнительные погодные условия в миссии и содержит пары ключ-значение, каждая на отдельной строке.
 
-***
-**_Результат работы парсера секции:_**
-```
-dict{
-    'weather': {
-        'wind': {
-            'direction': 120.0,
-            'speed': 3.0,
+Пример секции::
+
+    [WEATHER]
+      WindDirection 120.0
+      WindSpeed 3.0
+      Gust 0
+      Turbulence 4
+
+Пример разбора:
+
+.. code-block:: python
+
+    {
+        'weather': {
+            'wind': {
+                'direction': 120.0,
+                'speed': 3.0,
+            },
+            'gust': <constant 'Gust.none'>,
+            'turbulence': <constant 'Turbulence.very_strong'>,
         },
-        'gust': 'none',
-        'turbulence': 'none',
-    },
-}
-```
+    }
+
+**Описание**:
+
+WindDirection
+  Направление ветра в градусах.
+
+  :Путь: ``weather.wind.direction``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
+
+WindSpeed
+  Скорость ветра в м/с.
+
+  :Путь: ``weather.wind.speed``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
+
+Gust
+  Целое число в диапазоне ``[0-3]``, которое определяет интенсивность порывов ветра.
+
+  :Путь: ``weather.gust``
+  :Тип: сложная константа `gust`_
+
+Turbulence
+  Целое число в диапазоне ``[0-4]``, которое определяет турбулентность.
+
+  :Путь: ``weather.turbulence``
+  :Тип: сложная константа `turbulence`_
+
+.. _gust: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/weather.py#L20
+.. _turbulence: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/weather.py#L27
