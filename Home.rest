@@ -1,0 +1,39 @@
+`il2fb-mission-parser` wiki
+===========================
+
+This wiki provides some information about the project in Russian.
+
+  **Note**: Please, `read the docs`_ to get full information in English.
+
+-----
+
+Вики проекта `il2fb-mission-parser`
+===================================
+
+Эта Вики содержит некоторую информацию о проекте на русском языке.
+
+  **Note**: Пожалуйста, посетите `read the docs`_ для получения полной информации на английском языке.
+
+Содержание
+^^^^^^^^^^
+
+#. [[Секция MAIN]]
+#. [[Секция Season]]
+#. [[Секция Weather]]
+#. [[Секция MDS]]
+#. [[Секция: RespawnTime]]
+#. [[Секция: MDS_Scouts]]
+#. [[Секция: Chiefs]]
+#. [[Секция: Chief_Road]]
+#. [[Секция: NStationary]]
+#. [[Секция: Buildings]]
+#. [[Секция: Target]]
+#. [[Секция: BornPlace]]
+#. [[Секция: BornPlace*]]
+#. [[Секция: BornPlaceCountries*]]
+#. [[Секция: StaticCamera]]
+#. [[Секция: FrontMarker]]
+#. [[Секция: Rocket]]
+#. [[Секция: Wing]]
+
+.. _read the docs: http://il-2-missions-parser.readthedocs.org/en/latest/
