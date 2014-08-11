@@ -21,7 +21,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция Season]]
 #. [[Секция Weather]]
 #. [[Секция MDS]]
-#. [[Секция: RespawnTime]]
+#. [[Секция RespawnTime]]
 #. [[Секция: MDS_Scouts]]
 #. [[Секция: Chiefs]]
 #. [[Секция: Chief_Road]]
