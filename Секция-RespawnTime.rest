@@ -1,0 +1,69 @@
+    **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/respawn-time.html>`_
+
+Класс ``il2fb.parsers.mission.parsers.RespawnTimeParser`` отвечает за разбор
+секции ``RespawnTime``. Эта секция определяет время восстановления статических
+объектов разных типов.
+
+Пример секции::
+
+    [RespawnTime]
+      Bigship 1000000
+      Ship 1000000
+      Aeroanchored 1000000
+      Artillery 1000000
+      Searchlight 1000000
+
+Пример разбора:
+
+.. code-block:: python
+
+    {
+        'respawn_time': {
+            'ships': {
+                'big': 1000000,
+                'small': 1000000,
+            },
+            'balloons': 1000000,
+            'artillery': 1000000,
+            'searchlights': 1000000,
+        },
+    }
+
+**Описание**:
+
+Время восстановления измеряется в секундах.
+
+Bigship
+  Время восстановления для больших кораблей.
+
+  :Путь: ``respawn_time.ships.big``
+  :Тип: ``int``
+  :Значение: Исходное значение, преобразованное в целое число
+
+Ship
+  Время восстановления для малых кораблей.
+
+  :Путь: ``respawn_time.ships.small``
+  :Тип: ``int``
+  :Значение: Исходное значение, преобразованное в целое число
+
+Aeroanchored
+  Время восстановления для аэростатов.
+
+  :Путь: ``respawn_time.balloons``
+  :Тип: ``int``
+  :Значение: Исходное значение, преобразованное в целое число
+
+Artillery
+  Время восстановления для ариллерии.
+
+  :Путь: ``respawn_time.artillery``
+  :Тип: ``int``
+  :Значение: Исходное значение, преобразованное в целое число
+
+Searchlight
+  Время восстановления для прожекторов.
+
+  :Путь: ``respawn_time.searchlights``
+  :Тип: ``int``
+  :Значение: Исходное значение, преобразованное в целое число
