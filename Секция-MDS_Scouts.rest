@@ -1,0 +1,40 @@
+    **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/mds_scouts.html>`_
+
+Класс ``il2fb.parsers.mission.parsers.MDSScoutsParser`` отвечает за разбор
+секций, имена которых начинаются с префикса ``MDS_Scouts_``. Эти секции задают
+списки самолетов, которые могут использоваться как разведчики.
+
+Всего известно 2 секции:
+
+#. ``MDS_Scouts_Red``
+#. ``MDS_Scouts_Blue``
+
+Каждая строка в такой секции содержит кодовоя имя самолета.
+
+Пример секции::
+
+    [MDS_Scouts_Red]
+      B-25H-1NA
+      B-25J-1NA
+      BeaufighterMk21
+
+Пример разбора:
+
+.. code-block:: python
+
+    {
+        'scout_planes_red': [
+            "B-25H-1NA",
+            "B-25J-1NA",
+            "BeaufighterMk21",
+        ],
+    }
+
+На выходе получаем словарь с одним единственным значением. Это значение
+представляет собой список кодовых имен самолетов. К списку можно обращаться с
+помощью ключа ``scout_planes_{suffix}``, где ``suffix`` - это исходный суффикс
+в названии секции, переведенный в нижний регистр. Таким образом возможны
+следующие ключи:
+
+#. ``scout_planes_red``
+#. ``scout_planes_blue``
