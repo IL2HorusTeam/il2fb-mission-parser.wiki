@@ -96,7 +96,7 @@
 Радар
 ^^^^^
 
-MDS_Radar_SetRadarToAdvanceMode
+``MDS_Radar_SetRadarToAdvanceMode``
   Включает расширенный режим для тумана войны: если эта опция включена, то все
   объекты разведчики будут показывать только те самолеты, которые находятся
   внутри их зоны обнаружения по радиусу и по высоте. Параметры радиуса
@@ -109,7 +109,7 @@ MDS_Radar_SetRadarToAdvanceMode
   :Тип: ``bool``
   :Значение: ``True``, если ``1``, иначе ``False``
 
-MDS_Radar_RefreshInterval
+``MDS_Radar_RefreshInterval``
   Период обновления радара (в секундах): сообщает игре, как быстро будут
   обновляться на карте обнаруженные позиции врага. Эта функция работает
   независимо от включенного или выключенного расширенного режима резведки.
@@ -118,7 +118,7 @@ MDS_Radar_RefreshInterval
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
-MDS_Radar_ShipsAsRadar
+``MDS_Radar_ShipsAsRadar``
   Корабли обнаруживают воздушного противника: корабли могут обнаруживать
   вражеские самолеты собственными радарами. Корабли разделяются на две группы:
   "Большие Корабли", которые оснащены мощными радарами дальнего диапазона
@@ -139,49 +139,49 @@ MDS_Radar_ShipsAsRadar
   :Тип: ``bool``
   :Значение: ``True``, если ``1``, иначе ``False``
 
-MDS_Radar_ShipRadar_MaxRange
+``MDS_Radar_ShipRadar_MaxRange``
   Максимальная дальность (в км) обнаружения воздушной цели большими кораблями.
 
   :Путь: ``radar.ships.big.max_range``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
-MDS_Radar_ShipRadar_MinHeight
+``MDS_Radar_ShipRadar_MinHeight``
   Минимальная высота обнаружения (в метрах) воздушной цели большими кораблями.
 
   :Путь: ``radar.ships.big.min_height``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
-MDS_Radar_ShipRadar_MaxHeight
+``MDS_Radar_ShipRadar_MaxHeight``
   Максимальная высота обнаружения (в метрах) воздушной цели большими кораблями.
 
   :Путь: ``radar.ships.big.max_height``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
-MDS_Radar_ShipSmallRadar_MaxRange
+``MDS_Radar_ShipSmallRadar_MaxRange``
   Максимальная дальность обнаружения (в км) воздушной цели малыми кораблями.
 
   :Путь: ``radar.ships.small.max_range``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
-MDS_Radar_ShipSmallRadar_MinHeight
+``MDS_Radar_ShipSmallRadar_MinHeight``
   Минимальная высота обнаружения (в метрах) воздушной цели малыми кораблями.
 
   :Путь: ``radar.ships.small.min_height``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
-MDS_Radar_ShipSmallRadar_MaxHeight
+``MDS_Radar_ShipSmallRadar_MaxHeight``
   Максимальная высота обнаружения (в метрах) воздушной цели малыми кораблями.
 
   :Путь: ``radar.ships.small.max_height``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
-MDS_Radar_ScoutsAsRadar
+``MDS_Radar_ScoutsAsRadar``
   Эта функция включает возможность обнаружения самолетами-разведчиками вражеских
   наземных частей и самолетов противника. Обнаруживать наземные объекты могут
   только выбранные самолеты.
@@ -190,7 +190,7 @@ MDS_Radar_ScoutsAsRadar
   :Тип: ``bool``
   :Значение: ``True``, если ``1``, иначе ``False``
 
-MDS_Radar_ScoutRadar_MaxRange
+``MDS_Radar_ScoutRadar_MaxRange``
   Дальность обнаружения: определяет расстояние (в км), на котором
   самолеты-разведчики могут обнаруживать самолеты противника.
 
@@ -198,7 +198,7 @@ MDS_Radar_ScoutRadar_MaxRange
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
-MDS_Radar_ScoutRadar_DeltaHeight
+``MDS_Radar_ScoutRadar_DeltaHeight``
   Зона обнаружения по высоте: определяет максимальную высоту (в метрах), на
   которой самолеты-разведчики могут обнаруживать наземные объекты противника.
 
@@ -206,7 +206,7 @@ MDS_Radar_ScoutRadar_DeltaHeight
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
-MDS_Radar_ScoutGroundObjects_Alpha
+``MDS_Radar_ScoutGroundObjects_Alpha``
   Угол (в градусах), на котором самолеты-разведчики могут обнаруживать наземные
   объекты противника.
 
@@ -238,7 +238,7 @@ MDS_Radar_ScoutGroundObjects_Alpha
 ИИ
 ^^
 
-MDS_Misc_DisableAIRadioChatter
+``MDS_Misc_DisableAIRadioChatter``
   Радиомолчание для ИИ: отключает голосовые и текстовые сообщения, передаваемые
   ботами по радио в сетевом режиме "дуэль".
 
@@ -246,7 +246,7 @@ MDS_Misc_DisableAIRadioChatter
   :Тип: ``bool``
   :Значение: ``True``, если ``1``, иначе ``False``
 
-MDS_Misc_DespawnAIPlanesAfterLanding
+``MDS_Misc_DespawnAIPlanesAfterLanding``
   Убирать ИИ-самолеты после посадки: когда самолеты под управлением компьютера
   приземляются и подъезжают к месту стоянки, они будут исчезать с карты,
   высвобождая тем самым ресурсы игры. Так же не будут мешать остальным игрокам.
@@ -259,7 +259,7 @@ MDS_Misc_DespawnAIPlanesAfterLanding
 Аэродром
 ^^^^^^^^
 
-MDS_Radar_EnableTowerCommunications
+``MDS_Radar_EnableTowerCommunications``
   Включить диспетчеров на аэродромах: включает коммуникационное меню радиокоманд
   (по умолчанию клавиша Tab).
 
@@ -267,14 +267,14 @@ MDS_Radar_EnableTowerCommunications
   :Тип: ``bool``
   :Значение: ``True``, если ``1``, иначе ``False``
 
-MDS_Radar_HideUnpopulatedAirstripsFromMinimap
+``MDS_Radar_HideUnpopulatedAirstripsFromMinimap``
   Скрывать неиспользуемые и вражеские аэродромы на карте на мини-карте.
 
   :Путь: ``homebase.hide_unpopulated``
   :Тип: ``bool``
   :Значение: ``True``, если ``1``, иначе ``False``
 
-MDS_Misc_HidePlayersCountOnHomeBase
+``MDS_Misc_HidePlayersCountOnHomeBase``
   Скрывать количество игроков на базе в брифинге: если включена эта опция, то
   количество игроков, располагающихся на каждой базе, на карте в брифинге будет
   скрыто.
@@ -295,21 +295,21 @@ MDS_Misc_HidePlayersCountOnHomeBase
 несогласованности между игроками, так как догфайт режим позволяет подключение
 игроков в любой момент времени.
 
-MDS_Misc_BombsCat1_CratersVisibilityMultiplier
+``MDS_Misc_BombsCat1_CratersVisibilityMultiplier``
   Множитель для времени жизни воронок от пушек, ракет и бомб до 100 кг.
 
   :Путь: ``crater_visibility_muptipliers.le_100kg``
   :Тип: ``float``
   :Значение: исходное значение, преобразованное в дробное число
 
-MDS_Misc_BombsCat2_CratersVisibilityMultiplier
+``MDS_Misc_BombsCat2_CratersVisibilityMultiplier``
   Множитель для времени жизни воронок от торпед, TinyTim и бомб до 1000 кг.
 
   :Путь: ``crater_visibility_muptipliers.le_1000kg``
   :Тип: ``float``
   :Значение: исходное значение, преобразованное в дробное число
 
-MDS_Misc_BombsCat3_CratersVisibilityMultiplier
+``MDS_Misc_BombsCat3_CratersVisibilityMultiplier``
   Множитель для времени жизни воронок от бомб свыше 1000 кг.
 
   :Путь: ``crater_visibility_muptipliers.gt_100kg``
@@ -320,7 +320,7 @@ MDS_Misc_BombsCat3_CratersVisibilityMultiplier
 Другое
 ^^^^^^
 
-MDS_Radar_DisableVectoring
+``MDS_Radar_DisableVectoring``
   Отключает в меню радиокоманд запрос у диспетчера наземной службы на следующие
   команды: ``Вектор на базу`` и ``Вектор на цель``. Функция может моделировать
   сценарии раннего периода войны, когда свои самолеты не могли отслеживаться
@@ -333,7 +333,7 @@ MDS_Radar_DisableVectoring
     обратное исходное значение, преобразованное в целое число:
     ``True``, если ``0``, иначе ``False``
 
-MDS_Radar_ScoutCompleteRecon
+``MDS_Radar_ScoutCompleteRecon``
   Только самолеты-разведчики могут выполнять задачи разведки.
 
   :Путь: ``only_scounts_complete_recon_targets``
