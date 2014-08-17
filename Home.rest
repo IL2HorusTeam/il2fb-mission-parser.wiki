@@ -23,7 +23,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция RespawnTime]]
 #. [[Секция MDS]]
 #. [[Секция MDS_Scouts]]
-#. [[Секция: Chiefs]]
+#. [[Секция Chiefs]]
 #. [[Секция: Chief_Road]]
 #. [[Секция: NStationary]]
 #. [[Секция: Buildings]]
