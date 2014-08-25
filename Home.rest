@@ -25,7 +25,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция MDS_Scouts]]
 #. [[Секция Chiefs]]
 #. [[Секция Chief_Road]]
-#. [[Секция: NStationary]]
+#. [[Секция NStationary]]
 #. [[Секция: Buildings]]
 #. [[Секция: Target]]
 #. [[Секция: BornPlace]]
