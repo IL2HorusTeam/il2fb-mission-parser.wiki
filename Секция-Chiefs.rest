@@ -29,26 +29,26 @@
         'chiefs': [
             {
                 'belligerent': <constant 'Belligerents.blue'>,
-                'code': "0_Chief",
-                'code_name': "1-BT7",
+                'id': "0_Chief",
+                'code': "1-BT7",
                 'type': <constant 'UnitTypes.armor'>,
             },
             {
                 'belligerent': <constant 'Belligerents.red'>,
-                'code': "1_Chief",
-                'code_name': "GAZ67",
+                'id': "1_Chief",
+                'code': "GAZ67",
                 'type': <constant 'UnitTypes.vehicle'>,
             },
             {
                 'belligerent': <constant 'Belligerents.red'>,
-                'code': "2_Chief",
-                'code_name': "USSR_FuelTrain/AA",
+                'id': "2_Chief",
+                'code': "USSR_FuelTrain/AA",
                 'type': <constant 'UnitTypes.train'>,
             },
             {
                 'belligerent': <constant 'Belligerents.red'>,
-                'code': "3_Chief",
-                'code_name': "G5",
+                'id': "3_Chief",
+                'code': "G5",
                 'recharge_time': 2.0,
                 'skill': <constant 'Skills.ace'>,
                 'waiting_time': 60,
@@ -66,17 +66,17 @@
     0_Chief Armor.1-BT7 2
 
 ``0_Chief``
-  Код объекта. Содержит слово ``Chief``, которову предшевствует целочисленный
-  порядковый номер. Этот код определяет движущийся объект или их группу. В
-  последнем случае журнал событий сервера будет содержать этот код, за которым
-  следует номер объекта в группе, например::  
+  Идентификатор объекта. Содержит слово ``Chief``, которову предшевствует
+  целочисленный порядковый номер. Этот код определяет движущийся объект или их
+  группу. В последнем случае журнал событий сервера будет содержать этот код, за
+  которым следует номер объекта в группе, например::  
 
       [5:25:14 PM] 0_Chief9 destroyed by 1_Chief2 at 11149.903 43949.902
 
   Здесь мы видим, что 9-й объект из группы ``0_Chief`` был уничтожен 2-м
   объектом из группы ``1_Chief``.
 
-  :Путь: ``code``
+  :Путь: ``id``
   :Тип: ``str``
   :Значение: исходная строка
 
@@ -88,17 +88,18 @@
 
   ..
 
-  :Путь: ``code_name``
+  :Путь: ``code``
   :Тип: ``str``
   :Значение: исходная строка
 
 ``2``
   Числовой код стороны, которой принадлежит объект.
 
-  :Путь: ``player.belligerent``
+  :Путь: ``belligerent``
   :Тип: сложная константа `стороны`_
 
------
+Дополнительные параметры кораблей
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Корабли имеют 3 дополнительных параметра. Давайте рассмотрим пример::
 
