@@ -1,7 +1,7 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/chief-road.html>`_
 
 Класс ``il2fb.parsers.mission.parsers.ChiefRoadParser`` отвечает за разбор
-секции ``N_Chief_Road``. Каждый объект, что описан в секции ``Chiefs``, имеет
+секции ``N_Chief_Road``. Каждый объект, что описан в [[секции Chiefs|Секция Chiefs]], имеет
 свой собственный маршрут. Каждый маршрут описан в отдельной секции
 ``N_Chief_Road``, где ``N`` - порядковый номер внутри секции ``Chiefs``.
 
