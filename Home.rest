@@ -26,7 +26,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция Chiefs]]
 #. [[Секция Chief_Road]]
 #. [[Секция NStationary]]
-#. [[Секция: Buildings]]
+#. [[Секция Buildings]]
 #. [[Секция: Target]]
 #. [[Секция: BornPlace]]
 #. [[Секция: BornPlace*]]
