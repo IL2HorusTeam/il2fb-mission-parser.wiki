@@ -28,7 +28,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция NStationary]]
 #. [[Секция Buildings]]
 #. [[Секция Target]]
-#. [[Секция: BornPlace]]
+#. [[Секция BornPlace]]
 #. [[Секция: BornPlace*]]
 #. [[Секция: BornPlaceCountries*]]
 #. [[Секция: StaticCamera]]
