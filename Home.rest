@@ -29,7 +29,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция Buildings]]
 #. [[Секция Target]]
 #. [[Секция BornPlace]]
-#. [[Секция: BornPlace*]]
+#. [[Секция BornPlace Aircrafts]]
 #. [[Секция: BornPlaceCountries*]]
 #. [[Секция: StaticCamera]]
 #. [[Секция: FrontMarker]]
