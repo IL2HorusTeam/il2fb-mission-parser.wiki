@@ -1,7 +1,7 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/bornplace-airforces.html>`_
 
 
-Класс ``il2fb.parsers.mission.parsers.BornPlaceAirforcesParser`` отвечает за
+Класс ``il2fb.parsers.mission.parsers.BornPlaceAirForcesParser`` отвечает за
 разбор секции ``BornPlaceCountriesN``, где ``N`` - порядковый номер авиабазы.
 Эта секция описывает список ВВС, которые доступны на авиабазе №N.
 
@@ -18,7 +18,7 @@
 .. code-block:: python
 
   {
-      'homebase_airforces_1': [
+      'homebase_air_forces_1': [
           <constant 'AirForces.luftwaffe'>,
           <constant 'AirForces.vvs_rkka'>,
       ],
@@ -26,7 +26,7 @@
 
 Конечным результатом работы парсера является словарь с одним единственным
 элементом, доступ к которому осуществляется посредством ключа
-``homebase_airforces_N``, где ``N`` - исходный номер авиабазы.
+``homebase_air_forces_N``, где ``N`` - исходный номер авиабазы.
 Значением является список `ВВС`_.
 
 .. _ВВС: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L89

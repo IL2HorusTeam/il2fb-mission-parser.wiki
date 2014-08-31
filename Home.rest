@@ -30,7 +30,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция Target]]
 #. [[Секция BornPlace]]
 #. [[Секция BornPlace Aircrafts]]
-#. [[Секция BornPlace Airforces]]
+#. [[Секция BornPlace Air Forces]]
 #. [[Секция StaticCamera]]
 #. [[Секция FrontMarker]]
 #. [[Секция Rocket]]
