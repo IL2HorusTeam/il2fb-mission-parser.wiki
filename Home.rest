@@ -32,7 +32,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция BornPlace Aircrafts]]
 #. [[Секция BornPlace Airforces]]
 #. [[Секция StaticCamera]]
-#. [[Секция: FrontMarker]]
+#. [[Секция FrontMarker]]
 #. [[Секция: Rocket]]
 #. [[Секция: Wing]]
 
