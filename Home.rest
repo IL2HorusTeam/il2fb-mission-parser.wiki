@@ -33,7 +33,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция BornPlace Airforces]]
 #. [[Секция StaticCamera]]
 #. [[Секция FrontMarker]]
-#. [[Секция: Rocket]]
+#. [[Секция Rocket]]
 #. [[Секция: Wing]]
 
 .. _read the docs: http://il-2-missions-parser.readthedocs.org/en/latest/
