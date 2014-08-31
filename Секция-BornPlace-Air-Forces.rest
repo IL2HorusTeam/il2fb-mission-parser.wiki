@@ -1,4 +1,4 @@
-    **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/bornplace-airforces.html>`_
+    **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/bornplace-air-forces.html>`_
 
 
 Класс ``il2fb.parsers.mission.parsers.BornPlaceAirForcesParser`` отвечает за
