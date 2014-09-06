@@ -3,7 +3,7 @@
 
 This wiki provides some information about the project in Russian.
 
-  **Note**: Please, `read the docs`_ to get full information in English.
+  **Note**: `Read the docs`_ to get full information in English.
 
 -----
 
@@ -12,7 +12,8 @@ This wiki provides some information about the project in Russian.
 
 Эта Вики содержит некоторую информацию о проекте на русском языке.
 
-  **Note**: Пожалуйста, посетите `read the docs`_ для получения полной информации на английском языке.
+  **Заметка**: Для получения полной информации на английском языке посетите
+  `read the docs`_.
 
 Содержание
 ^^^^^^^^^^
