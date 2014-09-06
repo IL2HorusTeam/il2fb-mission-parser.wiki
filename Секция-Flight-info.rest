@@ -73,39 +73,39 @@
 
 Пример разбора:
 
-  .. code-block:: python
+.. code-block:: python
 
-    {
-        '3GvIAP10_info': {
-            'air_force': <constant 'AirForces.vvs_rkka'>,
-            'regiment': <Regiment '3GvIAP'>,
-            'squadron': 2,
-            'flight': 1,
-            'count': 3,
-            'code': 'A_20C',
-            'weapons': 'default',
-            'fuel': 100,
-            'ai_only': True,
-            'with_parachutes': False,
-            'aircrafts': [
-                {
-                    'id': 0,
-                    'has_markings': True,
-                    'skill': <constant 'Skills.average'>,
-                },
-                {
-                    'id': 1,
-                    'has_markings': True,
-                    'skill': <constant 'Skills.average'>,
-                },
-                {
-                    'id': 2,
-                    'has_markings': True,
-                    'skill': <constant 'Skills.average'>,
-                },
-            ],
-        },
-    }
+  {
+      '3GvIAP10_info': {
+          'air_force': <constant 'AirForces.vvs_rkka'>,
+          'regiment': <Regiment '3GvIAP'>,
+          'squadron': 2,
+          'flight': 1,
+          'count': 3,
+          'code': 'A_20C',
+          'weapons': 'default',
+          'fuel': 100,
+          'ai_only': True,
+          'with_parachutes': False,
+          'aircrafts': [
+              {
+                  'id': 0,
+                  'has_markings': True,
+                  'skill': <constant 'Skills.average'>,
+              },
+              {
+                  'id': 1,
+                  'has_markings': True,
+                  'skill': <constant 'Skills.average'>,
+              },
+              {
+                  'id': 2,
+                  'has_markings': True,
+                  'skill': <constant 'Skills.average'>,
+              },
+          ],
+      },
+  }
 
 Описание:
 
@@ -186,34 +186,34 @@
 
 Пример разбора:
 
-  .. code-block:: python
+.. code-block:: python
 
-      {
-          'UN_NN03_info': {
-              'air_force': <constant 'AirForces.usn'>,
-              'regiment': None,
-              'squadron': 1,
-              'flight': 4,
-              'count': 2,
-              'code': 'B_17G',
-              'weapons': 'default',
-              'fuel': 100,
-              'ai_only': False,
-              'with_parachutes': True,
-              'aircrafts': [
-                  {
-                      'id': 0,
-                      'has_markings': True,
-                      'skill': <constant 'Skills.veteran'>,
-                  },
-                  {
-                      'id': 1,
-                      'has_markings': True,
-                      'skill': <constant 'Skills.ace'>,
-                  },
-              ],
-          },
-      }
+    {
+        'UN_NN03_info': {
+            'air_force': <constant 'AirForces.usn'>,
+            'regiment': None,
+            'squadron': 1,
+            'flight': 4,
+            'count': 2,
+            'code': 'B_17G',
+            'weapons': 'default',
+            'fuel': 100,
+            'ai_only': False,
+            'with_parachutes': True,
+            'aircrafts': [
+                {
+                    'id': 0,
+                    'has_markings': True,
+                    'skill': <constant 'Skills.veteran'>,
+                },
+                {
+                    'id': 1,
+                    'has_markings': True,
+                    'skill': <constant 'Skills.ace'>,
+                },
+            ],
+        },
+    }
 
 Как видно в предыдущей секции, информация о звене может содержать параметр
 ``Skill``. Он определяет уровень навыков для всех самолетов в звене.
