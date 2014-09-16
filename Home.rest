@@ -37,6 +37,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция Rocket]]
 #. [[Секция Wing]]
 #. [[Секция Flight info]]
+#. [[Секция Flight route]]
 
 
 .. _read the docs: http://il-2-missions-parser.readthedocs.org/en/latest/
