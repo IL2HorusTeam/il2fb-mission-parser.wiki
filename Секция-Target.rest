@@ -19,7 +19,7 @@
               'type': <constant 'TargetTypes.recon'>,
               'priority': <constant 'TargetPriorities.secondary'>,
               'in_sleep_mode': True,
-              'waiting_time': 50,
+              'delay': 50,
               'requires_landing': False,
               'pos': {
                   'x': 133978.0,
@@ -31,7 +31,7 @@
               'type': <constant 'TargetTypes.recon'>,
               'priority': <constant 'TargetPriorities.primary'>,
               'in_sleep_mode': True,
-              'waiting_time': 40,
+              'delay': 40,
               'requires_landing': True,
               'pos': {
                   'x': 134459.0,
@@ -81,7 +81,7 @@
               'type': <constant 'TargetTypes.destroy'>,
               'priority': <constant 'TargetPriorities.primary'>,
               'in_sleep_mode': False,
-              'waiting_time': 0,
+              'delay': 0,
               'destruction_level': 50,
               'pos': {
                   'x': 90939.0,
@@ -119,9 +119,9 @@
   :Значение: ``True``, если ``1``, иначе ``False``
 
 ``0``
-  Время ожидания (в минутах).
+  Задержка (в минутах).
 
-  :Путь: ``waiting_time``
+  :Путь: ``delay``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
@@ -195,7 +195,7 @@
               'type': <constant 'TargetTypes.destroy_area'>,
               'priority': <constant 'TargetPriorities.secondary'>,
               'in_sleep_mode': True,
-              'waiting_time': 60,
+              'delay': 60,
               'destruction_level': 75,
               'pos': {
                   'x': 133960.0,
@@ -226,9 +226,9 @@
   :Значение: ``True``, если ``1``, иначе ``False``
 
 ``60``
-  Время ожидания (в минутах).
+  Задержка (в минутах).
 
-  :Путь: ``waiting_time``
+  :Путь: ``delay``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
@@ -278,7 +278,7 @@
               'type': <constant 'TargetTypes.destroy_bridge'>,
               'priority': <constant 'TargetPriorities.hidden'>,
               'in_sleep_mode': True,
-              'waiting_time': 30,
+              'delay': 30,
               'pos': {
                   'x': 135786.0,
                   'y': 84596.0,
@@ -314,9 +314,9 @@
   :Значение: ``True``, если ``1``, иначе ``False``
 
 ``30``
-  Время ожидания (в минутах).
+  Задержка (в минутах).
 
-  :Путь: ``waiting_time``
+  :Путь: ``delay``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
@@ -383,7 +383,7 @@
               'type': <constant 'TargetTypes.recon'>,
               'priority': <constant 'TargetPriorities.secondary'>,
               'in_sleep_mode': True,
-              'waiting_time': 50,
+              'delay': 50,
               'requires_landing': False,
               'pos': {
                   'x': 133978.0,
@@ -395,7 +395,7 @@
               'type': <constant 'TargetTypes.recon'>,
               'priority': <constant 'TargetPriorities.primary'>,
               'in_sleep_mode': True,
-              'waiting_time': 40,
+              'delay': 40,
               'requires_landing': True,
               'pos': {
                   'x': 134459.0,
@@ -436,9 +436,9 @@
   :Значение: ``True``, если ``1``, иначе ``False``
 
 ``40``
-  Время ожидания (в минутах).
+  Задержка (в минутах).
 
-  :Путь: ``waiting_time``
+  :Путь: ``delay``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
@@ -516,7 +516,7 @@
             'type': <constant 'TargetTypes.escort'>,
             'priority': <constant 'TargetPriorities.primary'>,
             'in_sleep_mode': True,
-            'waiting_time': 10,
+            'delay': 10,
             'destruction_level': 75,
             'pos': {
                 'x': 134183.0,
@@ -554,9 +554,9 @@
   :Значение: ``True``, если ``1``, иначе ``False``
 
 ``10``
-  Время ожидания (в минутах).
+  Задержка (в минутах).
 
-  :Путь: ``waiting_time``
+  :Путь: ``delay``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
@@ -630,7 +630,7 @@
               'type': <constant 'TargetTypes.cover'>,
               'priority': <constant 'TargetPriorities.secondary'>,
               'in_sleep_mode': True,
-              'waiting_time': 20,
+              'delay': 20,
               'destruction_level': 25,
               'pos': {
                   'x': 132865.0,
@@ -669,9 +669,9 @@
   :Значение: ``True``, если ``1``, иначе ``False``
 
 ``20``
-  Время ожидания (в минутах).
+  Задержка (в минутах).
 
-  :Путь: ``waiting_time``
+  :Путь: ``delay``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
@@ -745,7 +745,7 @@
               'type': <constant 'TargetTypes.cover_area'>,
               'priority': <constant 'TargetPriorities.secondary'>,
               'in_sleep_mode': True,
-              'waiting_time': 30,
+              'delay': 30,
               'destruction_level': 50,
               'pos': {
                   'x': 134064.0,
@@ -776,9 +776,9 @@
   :Значение: ``True``, если ``1``, иначе ``False``
 
 ``30``
-  Время ожидания (в минутах).
+  Задержка (в минутах).
 
-  :Путь: ``waiting_time``
+  :Путь: ``delay``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
@@ -828,7 +828,7 @@
               'type': <constant 'TargetTypes.cover_bridge'>,
               'priority': <constant 'TargetPriorities.hidden'>,
               'in_sleep_mode': True,
-              'waiting_time': 30,
+              'delay': 30,
               'pos': {
                   'x': 135896.0,
                   'y': 84536.0,
@@ -864,9 +864,9 @@
   :Значение: ``True``, если ``1``, иначе ``False``
 
 ``30``
-  Время ожидания (в минутах).
+  Задержка (в минутах).
 
-  :Путь: ``waiting_time``
+  :Путь: ``delay``
   :Тип: ``int``
   :Значение: исходное значение, преобразованное в целое число
 
