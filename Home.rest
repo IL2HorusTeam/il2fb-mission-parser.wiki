@@ -12,7 +12,7 @@ This wiki provides some information about the project in Russian.
 
 Эта Вики содержит некоторую информацию о проекте на русском языке.
 
-  **Заметка**: Для получения полной информации на английском языке посетите
+  **Заметка**: Для получения полной информации посетите англоязычную версию на
   `read the docs`_.
 
 Содержание
@@ -38,6 +38,7 @@ This wiki provides some information about the project in Russian.
 #. [[Секция Wing]]
 #. [[Секция Flight info]]
 #. [[Секция Flight route]]
+#. [[Парсер файла миссии]]
 
 
 .. _read the docs: http://il-2-missions-parser.readthedocs.org/en/latest/
