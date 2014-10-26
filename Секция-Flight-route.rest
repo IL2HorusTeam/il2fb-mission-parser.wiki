@@ -8,11 +8,9 @@
 определяют дополнительные параметры для точки, определенной на предыдущей
 строке.
 
-Конечным результатом работы парсера является словарь с одним элементом, доступ
-к которому осуществляется посредством ключа ``FLIGHT_ID_route``, где
-``FLIGHT_ID`` - идентификатор звена, который присутствует в секции ``Wing``.
-Значением является список словарей, где каждый словарь описывает отдельныу
-точку маршрута.
+Конечным результатом работы парсера является словарь с элементом
+``FLIGHT_ID_route``, где ``FLIGHT_ID`` - идентификатор звена, который
+присутствует в секции ``Wing``. Элемент содержит список точек.
 
 Пример секции::
 
@@ -32,117 +30,75 @@
 .. code-block:: python
 
   {
-      '3GvIAP01_route': [
-          {
-              'type': <constant 'RoutePointTypes.takeoff_normal'>,
-              'pos': {
-                  'x': 193373.53,
-                  'y': 99288.17,
-                  'z': 0.0,
-              },
-              'speed': 0.0,
-              'formation': None,
-              'radio_silence': False,
-              'options': {
-                  'delay': 10,
-                  'spacing': 20,
-              }
-          },
-          {
-              'type': <constant 'RoutePointTypes.patrol_triangle'>,
-              'pos': {
-                  'x': 98616.72,
-                  'y': 78629.31,
-                  'z': 500.00,
-              },
-              'speed': 300.00,
-              'formation': Formations.echelon_right,
-              'radio_silence': False,
-              'options': {
-                  'cycles': 1,
-                  'timeout': 1,
-              },
-              'pattern': {
-                  'angle': 25,
-                  'side_size': 5,
-                  'altitude_difference': 500,
-              },
-          },
-          {
-              'type': <constant 'RoutePointTypes.air_attack'>,
-              'pos': {
-                  'x': 63028.34,
-                  'y': 42772.13,
-                  'z': 500.00,
-              },
-              'speed': 300.00,
-              'formation': None,
-              'target': {
-                  'id': "r0100",
-                  'route_point': 1,
-              },
-              'radio_silence': False,
-          },
-          {
-              'type': <constant 'RoutePointTypes.ground_attack'>,
-              'pos': {
-                  'x': 99737.30,
-                  'y': 79106.06,
-                  'z': 500.00,
-              },
-              'speed': 300.00,
-              'target': {
-                  'id': "0_Chief",
-                  'route_point': 0,
-              },
-              'formation': None,
-              'radio_silence': False,
-          },
-          {
-              'type': <constant 'RoutePointTypes.ground_attack'>,
-              'pos': {
-                  'x': 74338.61,
-                  'y': 29746.57,
-                  'z': 500.00,
-              },
-              'speed': 300.00,
-              'target': {
-                  'id': "4_Static",
-                  'route_point': 0,
-              },
-              'formation': None,
-              'radio_silence': False,
-          },
-          {
-              'type': <constant 'RoutePointTypes.ground_attack'>,
-              'pos': {
-                  'x': 82387.92,
-                  'y': 51163.75,
-                  'z': 500.00,
-              },
-              'speed': 300.00,
-              'target': {
-                  'id': "0_Rocket",
-                  'route_point': 0,
-              },
-              'formation': None,
-              'radio_silence': False,
-          },
-          {
-              'type': <constant 'RoutePointTypes.landing_straight'>,
-              'pos': {
-                  'x': 185304.27,
-                  'y': 54570.12,
-                  'z': 0.00,
-              },
-              'speed': 0.00,
-              'formation': None,
-              'radio_silence': True,
-          },
+      'flight_route_3GvIAP01': [
+          FlightRouteTakeoffPoint(
+              type=RoutePointTypes.takeoff_normal,
+              pos=Point3D(193373.53, 99288.17, 0.0),
+              speed=0.0,
+              formation=None,
+              radio_silence=False,
+              delay=10,
+              spacing=20,
+          ),
+          FlightRoutePatrolPoint(
+              type=RoutePointTypes.patrol_triangle,
+              pos=Point3D(98616.72, 78629.31, 500.00),
+              speed=300.00,
+              formation=Formations.echelon_right,
+              radio_silence=False,
+              patrol_cycles=1,
+              patrol_timeout=1,
+              pattern_angle=25,
+              pattern_side_size=5,
+              pattern_altitude_difference=500,
+          ),
+          FlightRouteAttackPoint(
+              type=RoutePointTypes.air_attack,
+              pos=Point3D(63028.34, 42772.13, 500.00),
+              speed=300.00,
+              formation=None,
+              radio_silence=False,
+              target_id='r0100',
+              target_route_point=1,
+          ),
+          FlightRouteAttackPoint(
+              type=RoutePointTypes.ground_attack,
+              pos=Point3D(99737.30, 79106.06, 500.00),
+              speed=300.00,
+              formation=None,
+              radio_silence=False,
+              target_id='0_Chief',
+              target_route_point=0,
+          ),
+          FlightRouteAttackPoint(
+              type=RoutePointTypes.ground_attack,
+              pos=Point3D(74338.61, 29746.57, 500.00),
+              speed=300.00,
+              formation=None,
+              radio_silence=False,
+              target_id='4_Static',
+              target_route_point=0,
+          ),
+          FlightRouteAttackPoint(
+              type=RoutePointTypes.ground_attack,
+              pos=Point3D(82387.92, 51163.75, 500.00),
+              speed=300.00,
+              formation=None,
+              radio_silence=False,
+              target_id='0_Rocket',
+              target_route_point=0,
+          ),
+          FlightRoutePoint(
+              type=RoutePointTypes.landing_straight,
+              pos=Point3D(185304.27, 54570.12, 0.00),
+              speed=0.00,
+              formation=None,
+              radio_silence=True,
+          ),
       ]
   }
 
-Существует 4 разгных типа точек маршрута. У каждого из них есть свои подтипы.
+Существует 4 разных типа точек маршрута. У каждого из них есть свои подтипы.
 Все доступные типы описаны как `типы точек маршрута`_.
 
 .. contents::
@@ -162,7 +118,7 @@
     :alt: Направление взлета
     :align: center
 
-Также можно задать расстояние между самолетами на земле. Также можно установить
+Можно задать расстояние между самолетами на земле. Также можно установить
 задержку взлета.
 
 При нормальном типе взлета расположение самолетов автоматически будет привязано
@@ -181,64 +137,60 @@
 
 .. code-block:: python
 
-  {
-      'type': <constant 'RoutePointTypes.takeoff_in_line'>,
-      'speed': 0.0,
-      'pos': {
-          'x': 80156.47,
-          'y': 47263.58,
-          'z': 0.0,
-      },
-      'formation': None,
-      'radio_silence': False,
-      'options': {
-          'delay': 2,
-          'spacing': 20,
-      },
-  }
+  FlightRouteTakeoffPoint(
+      type=RoutePointTypes.takeoff_in_line,
+      pos=Point3D(80156.47, 47263.58, 0.0),
+      speed=0.0,
+      formation=None,
+      radio_silence=False,
+      delay=2,
+      spacing=20,
+  )
+
+Точки взлета описываются с помощью `структур FlightRouteTakeoffPoint`_.
 
 Рассмотрим определенные строки:
 
 ``TAKEOFF_003``
   Тип точки маршрута (взлет в линию).
 
-  :Output path: ``type``
-  :Output type: сложная константа `типы точек маршрута`_
+  :Путь: ``type``
+  :Тип: сложная константа `типы точек маршрута`_
 
 ``80156.47``
   Координата X.
 
-  :Output path: ``pos.x``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.x``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``47263.58``
   Координата Y.
 
-  :Output path: ``pos.y``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.y``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``0``
   Координата Z.
 
-  :Output path: ``pos.z``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.z``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``0``
   Скорость.
 
-  :Output path: ``speed``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``speed``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``&0``
   Указывает, включен ли для этой точки режим радиомолчания.
 
-  :Output path: ``radio_silence``
-  :Output type: ``bool``
-  :Output value: ``True``, если ``&1``, иначе ``False``
+  :Путь: ``radio_silence``
+  :Тип: ``bool``
+  :Значение: ``True``, если ``&1``, иначе ``False``
 
 ..
 
@@ -255,16 +207,16 @@
 ``2``
   Временная задержка (в минутах)
 
-  :Output path: ``options.delay``
-  :Output type: ``int``
-  :Output value: исходное значение, преобразованное в целое число
+  :Путь: ``delay``
+  :Тип: ``int``
+  :Значение: исходное значение, преобразованное в целое число
 
 ``20``
   Расстояние между самолетами (в метрах).
 
-  :Output path: ``options.spacing``
-  :Output type: ``int``
-  :Output value: исходное значение, преобразованное в целое число
+  :Путь: ``spacing``
+  :Тип: ``int``
+  :Значение: исходное значение, преобразованное в целое число
 
 ``0``
   Не используется для взлета.
@@ -276,9 +228,9 @@
 Нормальный полет включает в себя крейсерство, патрулирование и артиллерийскую
 корректировку.
 
-Патрулирование определяет циклическое движение согласно определенному шаблону (
-треугольнику, по квадрату и т.д.). Можно установить угол вращения шаблона (
-направление в первой точке шаблона), размер стороны шаблона (в км) и разницу
+Патрулирование определяет циклическое движение согласно определенному шаблону
+(по треугольнику, по квадрату и т.д.). Можно установить угол вращения шаблона
+(направление в первой точке шаблона), размер стороны шаблона (в км) и разницу
 высот между точками (восходящий или низходящий шаблон).
 
 .. image:: https://raw.githubusercontent.com/IL2HorusTeam/il2fb-mission-parser/master/docs/parsers/images/flight-pattern.png
@@ -291,9 +243,9 @@
 критерий выведет ИИ из цикла патрулирования. Нулевое значение указывает, что
 критерий игнорируется.
 
-Точки маршрута типа ``артиллерийский корректировщик`` имеют такие параметры,
-как: количество циклов, таймер, направление и размер стороны. Тем не менее,
-эти параметры почему-то ни на что не влияют.
+Точки маршрута типа ``артиллерийский корректировщик`` имеют такие параметры
+как: количество циклов, таймер, направление и размер стороны шаблона. Тем не
+менее, эти параметры почему-то ни на что не влияют.
 
 Пример определения::
 
@@ -304,75 +256,71 @@
 
 .. code-block:: python
 
-  {
-      'type': <constant 'RoutePointTypes.patrol_triangle'>,
-      'pos': {
-          'x': 98616.72,
-          'y': 98616.72,
-          'z': 500.00,
-      },
-      'speed': 300.00,
-      'formation': <constant 'Formations.echelon_right'>,
-      'radio_silence': False,
-      'options': {
-          'cycles': 1,
-          'timeout': 1,
-      },
-      'pattern': {
-          'angle': 25,
-          'side_size': 5,
-          'altitude_difference': 500,
-      },
-  }
+  FlightRoutePatrolPoint(
+      type=RoutePointTypes.patrol_triangle,
+      pos=Point3D(98616.72, 98616.72, 500.00),
+      speed=300.00,
+      formation=Formations.echelon_right,
+      radio_silence=False,
+      patrol_cycles=1,
+      patrol_timeout=1,
+      pattern_angle=25,
+      pattern_side_size=5,
+      pattern_altitude_difference=500,
+  )
+
+Точки патрулирования описываются с помощью `структур FlightRoutePatrolPoint`_.
+В остальных случаях (точки нормального полета и артиллерийской корректировки)
+используется `структура FlightRoutePoint`_.
 
 Рассмотрим определенные строки:
 
 ``NORMFLY_401``
   Тип точки маршрута (патрулирование по треугольнику).
 
-  :Output path: ``type``
-  :Output type: сложная константа `типы точек маршрута`_
+  :Путь: ``type``
+  :Тип: сложная константа `типы точек маршрута`_
 
 ``98616.72``
   Координата X.
 
-  :Output path: ``pos.x``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.x``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``98616.72``
   Координата Y.
 
-  :Output path: ``pos.y``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.y``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``500.00``
   Координата Z.
 
-  :Output path: ``pos.z``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.z``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``300.00``
   Скорость.
 
-  :Output path: ``speed``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``speed``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``&0``
   Указывает, включен ли для этой точки режим радиомолчания.
 
-  :Output path: ``radio_silence``
-  :Output type: ``bool``
-  :Output value: ``True``, если ``&1``, иначе ``False``
+  :Путь: ``radio_silence``
+  :Тип: ``bool``
+  :Значение: ``True``, если ``&1``, иначе ``False``
 
 ``F2``
   Тип авиационного построения (правый пеленг).
 
-  :Output path: ``formation``
-  :Output type: сложная константа `авиационные построения`_ или ``None``
+  :Путь: ``formation``
+  :Тип: сложная константа `авиационные построения`_ или ``None``
 
 ..
 
@@ -383,40 +331,40 @@
   Указывает, что данная строка содержит дополнительные параметры для точки,
   определенной в предыдущей строке.
 
-``1``
+``1`` [1]_
   Число циклов, которое необходимо выполнить.
 
-  :Output path: ``options.cycles``
-  :Output type: ``int``
-  :Output value: исходное значение, преобразованное в целое число
+  :Путь: ``patrol_cycles``
+  :Тип: ``int``
+  :Значение: исходное значение, преобразованное в целое число
 
-``2``
+``2`` [1]_
   Максимальное время патрулирования (в минутах).
 
-  :Output path: ``options.timeout``
-  :Output type: ``int``
-  :Output value: исходное значение, преобразованное в целое число
+  :Путь: ``patrol_timeout``
+  :Тип: ``int``
+  :Значение: исходное значение, преобразованное в целое число
 
-``25``
+``25`` [1]_
   Угол поворота шаблона (в градусах).
 
-  :Output path: ``pattern.angle``
-  :Output type: ``int``
-  :Output value: исходное значение, преобразованное в целое число
+  :Путь: ``pattern_angle``
+  :Тип: ``int``
+  :Значение: исходное значение, преобразованное в целое число
 
-``5``
+``5`` [1]_
   Размер стороны шаблона (в км).
 
-  :Output path: ``pattern.side_size``
-  :Output type: ``int``
-  :Output value: исходное значение, преобразованное в целое число
+  :Путь: ``pattern_side_size``
+  :Тип: ``int``
+  :Значение: исходное значение, преобразованное в целое число
 
-``500``
+``500`` [1]_
   Разница высот (в метрах).
 
-  :Output path: ``pattern.altitude_difference``
-  :Output type: ``int``
-  :Output value: исходное значение, преобразованное в целое число
+  :Путь: ``pattern_altitude_difference``
+  :Тип: ``int``
+  :Значение: исходное значение, преобразованное в целое число
 
 
 Атака
@@ -445,95 +393,86 @@
 .. code-block:: python
 
   [
-      {
-          'type': <constant 'RoutePointTypes.air_attack'>,
-          'pos': {
-              'x': 63028.34,
-              'y': 42772.13,
-              'z': 500.00,
-          },
-          'speed': 300.00,
-          'formation': None,
-          'target': {
-              'id': "r0100",
-              'route_point': 1,
-          },
-          'radio_silence': False,
-      },
-      {
-          'type': <constant 'RoutePointTypes.ground_attack'>,
-          'pos': {
-              'x': 99737.30,
-              'y': 79106.06,
-              'z': 500.00,
-          },
-          'speed': 300.00,
-          'target': {
-              'id': "0_Chief",
-              'route_point': 0,
-          },
-          'formation': None,
-          'radio_silence': False,
-      },
+      FlightRouteAttackPoint(
+          type=RoutePointTypes.air_attack,
+          pos=Point3D(63028.34, 42772.13, 500.00),
+          speed=300.00,
+          formation=None,
+          radio_silence=False,
+          target_id='r0100',
+          target_route_point=1,
+      ),
+      FlightRouteAttackPoint(
+          type=RoutePointTypes.ground_attack,
+          pos=Point3D(99737.30, 79106.06, 500.00),
+          speed=300.00,
+          formation=None,
+          radio_silence=False,
+          target_id='0_Chief',
+          target_route_point=0,
+      ),
   ]
+
+
+Точки атаки описываются с помощью `структур FlightRouteAttackPoint`_.
 
 Рассмотрим вторую строку:
 
 ``GATTACK``
   Тип точки маршрута (атаковать наземную цель).
 
-  :Output path: ``type``
-  :Output type: сложная константа `типы точек маршрута`_
+  :Путь: ``type``
+  :Тип: сложная константа `типы точек маршрута`_
 
 ``99737.30``
   Координата X.
 
-  :Output path: ``pos.x``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.x``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``79106.06``
   Координата Y.
 
-  :Output path: ``pos.y``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.y``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``500.00``
   Координата Z.
 
-  :Output path: ``pos.z``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.z``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``300.00``
   Скорость.
 
-  :Output path: ``speed``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``speed``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``0_Chief``
   Идентификатор цели, которую необходимо атаковать.
 
-  :Output path: ``target.id``
-  :Output type: ``str``
-  :Output value: исходная строка
+  :Путь: ``target_id``
+  :Тип: ``str``
+  :Значение: исходная строка
 
 ``0``
   Номер точки объекта, который необходимо атаковать (не имееет значения для
   неподвижных объектов).
 
-  :Output path: ``target.route_point``
-  :Output type: ``int``
-  :Output value: исходное значение, преобразованное в целое число
+  :Путь: ``target_route_point``
+  :Тип: ``int``
+  :Значение: исходное значение, преобразованное в целое число
 
 ``&0``
   Указывает, включен ли для этой точки режим радиомолчания.
 
-  :Output path: ``radio_silence``
-  :Output type: ``bool``
-  :Output value: ``True``, если ``&1``, иначе ``False``
+  :Путь: ``radio_silence``
+  :Тип: ``bool``
+  :Значение: ``True``, если ``&1``, иначе ``False``
 
 
 Посадка
@@ -563,61 +502,73 @@
 
 .. code-block:: python
 
-  {
-      'type': <constant 'RoutePointTypes.landing_straight'>,
-      'pos': {
-          'x': 185304.27,
-          'y': 54570.12,
-          'z': 0.00,
-      },
-      'speed': 0.00,
-      'formation': None,
-      'radio_silence': True,
-  }
+  FlightRoutePoint(
+      type=RoutePointTypes.landing_straight,
+      pos=Point3D(185304.27, 54570.12, 0.00),
+      speed=0.00,
+      formation=None,
+      radio_silence=True,
+  )
+
+Точки посадки не имеют особых параметров и описываются с помощью
+`структур FlightRoutePoint`_.
 
 Описание:
 
 ``LANDING_104``
   Тип точки маршрута (посадка ``по прямой``).
 
-  :Output path: ``type``
-  :Output type: сложная константа `типы точек маршрута`_
+  :Путь: ``type``
+  :Тип: сложная константа `типы точек маршрута`_
 
 ``185304.27``
   Координата X.
 
-  :Output path: ``pos.x``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.x``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``54570.12``
   Координата Y.
 
-  :Output path: ``pos.y``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.y``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``0``
   Координата Z.
 
-  :Output path: ``pos.z``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``pos.z``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``0``
   Скорость.
 
-  :Output path: ``speed``
-  :Output type: ``float``
-  :Output value: исходное значение, преобразованное в вещественное число
+  :Путь: ``speed``
+  :Тип: ``float``
+  :Значение: исходное значение, преобразованное в вещественное число
 
 ``&1``
   Указывает, включен ли для этой точки режим радиомолчания.
 
-  :Output path: ``radio_silence``
-  :Output type: ``bool``
-  :Output value: ``True``, если ``&1``, иначе ``False``
+  :Путь: ``radio_silence``
+  :Тип: ``bool``
+  :Значение: ``True``, если ``&1``, иначе ``False``
 
 
-.. _типы точек маршрута: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/flight.py#L20
-.. _авиационные построения: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/flight.py#L10
+---------
+
+Примечания:
+
+.. [#] Только для точек патрулирования.
+
+
+.. _структура FlightRoutePoint: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L187
+.. _структур FlightRoutePoint: `структура FlightRoutePoint`_
+.. _структур FlightRouteTakeoffPoint: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L204
+.. _структур FlightRoutePatrolPoint: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L215
+.. _структур FlightRouteAttackPoint: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L233
+
+.. _типы точек маршрута: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/flight.py#L21
+.. _авиационные построения: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/flight.py#L11
