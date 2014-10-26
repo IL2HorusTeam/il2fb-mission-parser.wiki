@@ -10,7 +10,7 @@
   [NStationary]
     0_Static vehicles.stationary.Stationary$Wagon1 1 152292.72 89662.80 360.00 0.0
     1_Static vehicles.artillery.Artillery$SdKfz251 2 31333.62 90757.91 600.29 0.0 0 1 1
-    2_Static vehicles.planes.Plane$I_16TYPE24 2 134146.89 88005.43 336.92 0.0 de 2 1.0 I-16type24_G1_RoW3.bmp 1
+    2_Static vehicles.planes.Plane$I_16TYPE24 1 134146.89 88005.43 336.92 0.0 null 2 1.0 I-16type24_G1_RoW3.bmp 1
     3_Static ships.Ship$G5 1 83759.05 115021.15 360.00 0.0 60 3 1.4
 
 
@@ -20,82 +20,79 @@
 
   {
       'stationary': [
-          {
-              'belligerent': <constant 'Belligerents.red'>,
-              'id': '0_Static',
-              'code': 'Wagon1',
-              'pos': {
-                  'x': 152292.72,
-                  'y': 89662.80,
-              },
-              'rotation_angle': 360.00,
-              'type': <constant 'UnitTypes.stationary'>,
-          },
-          {
-              'belligerent': <constant 'Belligerents.blue'>,
-              'id': '1_Static',
-              'code': 'SdKfz251',
-              'use_spotter': True,
-              'pos': {
-                  'x': 31333.62,
-                  'y': 90757.91,
-              },
-              'rotation_angle': 600.29,
-              'range': 0,
-              'skill': <constant 'Skills.average'>,
-              'type': <constant 'UnitTypes.artillery'>,
-              'awakening_time': 0.0,
-          },
-          {
-              'air_force': <constant 'AirForces.luftwaffe'>,
-              'allows_spawning': True,
-              'belligerent': <constant 'Belligerents.blue'>,
-              'id': '3_Static',
-              'code': 'I_16TYPE24',
-              'show_markings': True,
-              'pos': {
-                  'x': 134146.89,
-                  'y': 88005.43,
-              },
-              'rotation_angle': 336.92,
-              'is_restorable': True,
-              'skin': 'I-16type24_G1_RoW3.bmp',
-              'type': <constant 'UnitTypes.airplane'>,
-          },
-          {
-              'belligerent': <constant 'Belligerents.red'>,
-              'id': '9_Static',
-              'code': 'G5',
-              'recharge_time': 1.4,
-              'pos': {
-                  'x': 83759.05,
-                  'y': 115021.15,
-              },
-              'rotation_angle': 360.00,
-              'skill': <constant 'Skills.ace'>,
-              'awakening_time': 60,
-              'type': <constant 'UnitTypes.ship'>,
-          },
+          StationaryObject(
+              belligerent=Belligerents.red,
+              id='0_Static',
+              code='Wagon1',
+              pos=Point2D(152292.72, 89662.80),
+              rotation_angle=360.00,
+              type=UnitTypes.stationary,
+          ),
+          StationaryArtillery(
+              id='1_Static',
+              belligerent=Belligerents.blue,
+              code='SdKfz251',
+              pos=Point2D(31333.62, 90757.91),
+              rotation_angle=600.29,
+              type=UnitTypes.artillery,
+              awakening_time=0.0,
+              range=0,
+              skill=Skills.average,
+              use_spotter=True,
+          ),
+          StationaryAircraft(
+              id='2_Static',
+              code='I_16TYPE24',
+              belligerent=Belligerents.red,
+              pos=Point2D(134146.89, 88005.43),
+              rotation_angle=336.92,
+              type=UnitTypes.aircraft,
+              air_force=AirForces.vvs_rkka,
+              allows_spawning=True,
+              show_markings=True,
+              is_restorable=True,
+              skin="I-16type24_G1_RoW3.bmp",
+          ),
+          StationaryShip(
+              belligerent=Belligerents.red,
+              id='9_Static',
+              code='G5',
+              recharge_time=1.4,
+              pos=Point2D(83759.05, 115021.15),
+              rotation_angle=360.00,
+              skill=Skills.ace,
+              type=UnitTypes.ship,
+              awakening_time=60.0,
+          ),
       ],
   }
 
 
-Конечным результатом работы парсера является словарь с одним единственным
-элементом, доступ к которому осуществляется посредством ключа ``stationary``.
-Значением является список словарей, где каждый словарь описывает отдельный
-объект.
+Конечным результатом работы парсера является словарь с элементом
+``stationary`` который содержит список статических объектов.
 
-Для разных типов объектов набор параметров может отличаться:
+Для разных `типов объектов`_ набор параметров может отличаться:
 
 #. все объекты имеют минимум 7 параметров;
 #. артиллерия имеет 3 дополнительных параметра;
 #. самолеты имеют 5 дополнительных параметров;
 #. корабли имеют 3 дополнительных параметра.
 
-Давайте рассмотрим их все.
+Давайте рассмотрим их все:
 
-Общие параметры
-~~~~~~~~~~~~~~~
+.. contents::
+    :local:
+    :depth: 1
+    :backlinks: none
+
+
+Обычные объекты
+---------------
+
+Обычные объекты - это все те объекты, у которых обычный набор параметров, а
+именно: аэростаты, источники света, радиостанции, поезда, транспорт и проч.
+
+Для хранения данных об этих объектах используется `структура StationaryObject`_.
 
 Пример определения::
 
@@ -150,11 +147,18 @@
   :Значение: исходное значение, преобразованное в вещественное число
 
 ``0.0``
-  В общем случае этот параметр не ипользуется. Он имеет значение только для
-  артиллерии (см. ниже).
+  Этот параметр присутствует у всех объектов, но в общем случае не ипользуется.
+  Он имеет значение только для артиллерии (см. ниже).
 
-Дополнительные параметры для артиллерии
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Aртиллерия
+----------
+
+Aртиллерия имеет все те же параметры, что и обычные объекты. Так же в новых
+версиях игры артиллерия имеет некоторые дополнительные параметры, которые
+описаны ниже.
+
+Для хранения данных об этих объектах используется `структура StationaryArtillery`_.
 
 Пример определения::
 
@@ -167,45 +171,59 @@
 
   :Путь: ``awakening_time``
   :Тип: ``float``
-  :Значение: исходное значение, преобразованное в вещественное число
+  :Значение:
+    исходное значение, преобразованное в вещественное число (``0.0`` для
+    объектов старых версий)
 
 ``0``
   Дистанция открытия огня.
 
   :Путь: ``range``
   :Тип: ``int``
-  :Значение: исходное значение, преобразованное в целое число
+  :Значение:
+    исходное значение, преобразованное в целое число (``0`` для объектов старых
+    версий)
 
 ``1``
   Уровень мастерства стрелков.
 
   :Путь: ``skill``
   :Тип: сложная константа `навыки`_
+  :Значение: константа (``None`` для объектов старых версий)
+
 
 ``1``
-  Использовать корректировщик или нет.
+  Указывает, использовать корректировщик или нет.
 
   :Путь: ``use_spotter``
   :Тип: ``bool``
-  :Значение: ``True``, если ``1``, иначе ``False``
+  :Значение:
+    ``True``, если ``1``, иначе ``False`` (``False`` для объектов старых версий)
 
-Дополнительные параметры летающих аппаратов
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Летающие аппараты
+-----------------
+
+Летающие аппараты имеют все те же параметры, что и обычные объекты. Так же в
+новых версиях игры они имеют некоторые дополнительные параметры, которые
+описаны ниже.
+
+Для хранения данных об этих объектах используется `структура StationaryAircraft`_.
 
 Пример определения::
 
-  2_Static vehicles.planes.Plane$I_16TYPE24 2 134146.89 88005.43 336.92 0.0 de 2 1.0 I-16type24_G1_RoW3.bmp 1
+  2_Static vehicles.planes.Plane$I_16TYPE24 1 134146.89 88005.43 336.92 0.0 null 2 1.0 I-16type24_G1_RoW3.bmp 1
 
-``de``
-  Кодовое имя воздушных сил.
+``null``
+  Кодовое имя воздушных сил. Например, ``de`` или ``fr``. В этой секции
+  ВВС РККА почему-то имеют код ``null``.
 
   :Путь: ``air_force``
-  :Тип: сложная константа `воздушные силы`_ или ``None`` если ``nn``
-  :По умолчанию: ``null`` (ВВС РККА)
+  :Тип: сложная константа `воздушные силы`_
+  :Значение: константа (``None`` для объектов старых версий)
 
 ``2``
   Многозначительный параметр, который может принимать следующие значения:
-
 
   .. list-table::
      :widths: 20 80
@@ -218,29 +236,33 @@
      * - 1
        - Игроки **могут** использовать этот самолет для взлета
      * - 2
-       - Игроки **могут** использовать этот самолет для взлета, объект будет
-         восстановлен после успешной посадки
+       - Игроки **могут** использовать этот самолет для взлета, объект **будет
+         восстановлен** после успешной посадки
 
   :Путь: ``allows_spawning``
   :Тип: ``bool``
-  :Значение: ``True``, если ``1`` or ``2``, иначе ``False``
+  :Значение:
+    ``True``, если ``1`` или ``2``, иначе ``False`` (``False`` для объектов
+    старых версий)
 
   ..
 
-  :Путь: ``restorable``
+  :Путь: ``is_restorable``
   :Тип: ``bool``
-  :Значение: ``True``, если ``2``, иначе ``False``
-
+  :Значение:
+    ``True``, если ``2``, иначе ``False`` (``False`` для объектов старых версий)
 
 ``1.0``
-  Не используется.
+  Не используется (отсутствует у объектов старых версий).
 
 ``I-16type24_G1_RoW3.bmp``
   Название окраса.
 
   :Путь: ``skin``
   :Тип: ``str``
-  :Значение: исходная строка или ``None`` если ``null``
+  :Значение:
+    исходная строка или ``None``, если ``null`` (``None`` для объектов старых
+    версий)
   :По умолчанию: ``null``
 
 ``1``
@@ -248,11 +270,18 @@
 
   :Путь: ``show_markings``
   :Тип: ``bool``
-  :Значение: ``True``, если ``1``, иначе ``False``
+  :Значение:
+    ``True``, если ``1``, иначе ``False`` (``False`` для объектов старых версий)
 
 
-Дополнительные параметры кораблей
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Корабли
+-------
+
+Корабли имеют все те же параметры, что и обычные объекты. Так же в
+новых версиях игры они имеют некоторые дополнительные параметры, которые
+описаны ниже.
+
+Для хранения данных об этих объектах используется `структура StationaryShip`_.
 
 Пример описания::
 
@@ -265,23 +294,36 @@
 
   :Путь: ``awakening_time``
   :Тип: ``float``
-  :Значение: исходное значение, преобразованное в вещественное число
+  :Значение:
+    исходное значение, преобразованное в вещественное число (``0.0`` для
+    объектов старых версий)
 
 ``3``
   Уровень мастерства стрелков.
 
   :Путь: ``skill``
   :Тип: сложная константа `навыки`_
+  :Значение: константа (``None`` для объектов старых версий)
 
 ``1.4``
   Время перезарядки (в минутах) зенитных орудий на корабле.
 
   :Путь: ``recharge_time``
   :Тип: ``float``
-  :Значение: исходное значение, преобразованное в вещественное число
+  :Значение:
+    исходное значение, преобразованное в вещественное число (``0.0`` для
+    объектов старых версий)
 
 
-.. _тип объекта: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/__init__.py#L34
-.. _стороны: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L17
-.. _навыки: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/__init__.py#L27
-.. _воздушные силы: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L89
+.. _структура StationaryObject: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L123
+.. _структура StationaryArtillery: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L140
+.. _структура StationaryAircraft: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L155
+.. _структура StationaryShip: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L173
+
+.. _типы объектов: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/__init__.py#L35
+.. _типов объектов: `типы объектов`_
+.. _тип объекта: `типы объектов`_
+
+.. _стороны: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L20
+.. _навыки: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/__init__.py#L28
+.. _воздушные силы: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L94
