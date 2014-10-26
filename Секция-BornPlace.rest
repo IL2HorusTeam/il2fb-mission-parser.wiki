@@ -14,10 +14,10 @@
 .. code-block:: python
 
   {
-      'homebases': [
+      'home_bases': [
           {
               'range': 3000,
-              'belligerent': <constant 'Belligerents.red'>,
+              'belligerent': Belligerents.red,
               'show_default_icon': False,
               'friction': {
                   'enabled': False,
@@ -25,13 +25,8 @@
               },
               'spawning': {
                   'enabled': True,
-                  'has_parachutes': True,
+                  'with_parachutes': True,
                   'max_pilots': 0,
-                  'aircraft_limits': {
-                      'enabled': True,
-                      'consider_lost': True,
-                      'consider_stationary': True,
-                  },
                   'in_stationary': {
                       'enabled': False,
                       'return_to_start_position': False,
@@ -45,25 +40,27 @@
                           'if_deck_is_full': False,
                       },
                   },
+                  'aircraft_limitations': {
+                      'enabled': True,
+                      'consider_lost': True,
+                      'consider_stationary': True,
+                  },
               },
               'radar': {
                   'range': 50,
                   'min_height': 0,
                   'max_height': 5000,
               },
-              'pos': {
-                  'x': 121601.0,
-                  'y': 74883.0,
-              },
+              'pos': Point2D(121601.0, 74883.0),
           },
       ]
   }
 
-**Описание**:
 
-Конечным результатом работы парсера является словарь с одним единственным
-элементом, доступ к которому осуществляется посредством ключа ``homebases``.
-Значением является список словарей, где каждый словарь описывает отдельную
+**Описание параметров**:
+
+Конечным результатом работы парсера является словарь элементом ``home_bases``,
+который содержит список словарей, где каждый словарь описывает отдельную
 авиабазу.
 
 ``1``
@@ -96,7 +93,7 @@
 ``1``
   Имеют ли игроки парашюты, стартуя на этой базе.
 
-  :Путь: ``has_parachutes``
+  :Путь: ``spawning.with_parachutes``
   :Тип: ``bool``
   :Значение: ``True``, если ``1``, иначе ``False``
 
@@ -160,14 +157,14 @@
 ``1``
   Включить ограничение по самолетам.
 
-  :Путь: ``spawning.aircraft_limits.enabled``
+  :Путь: ``spawning.aircraft_limitations.enabled``
   :Тип: ``bool``
   :Значение: ``True``, если ``1``, иначе ``False``
 
 ``1``
   Уменьшать количество самолетов при потерях.
 
-  :Путь: ``spawning.aircraft_limits.consider_lost``
+  :Путь: ``spawning.aircraft_limitations.consider_lost``
   :Тип: ``bool``
   :Значение: ``True``, если ``1``, иначе ``False``
 
@@ -195,7 +192,7 @@
 ``1``
   Уменьшать количество самолетов при потерях стационарных самолетов.
 
-  :Путь: ``spawning.aircraft_limits.consider_stationary``
+  :Путь: ``spawning.aircraft_limitations.consider_stationary``
   :Тип: ``bool``
   :Значение: ``True``, если ``1``, иначе ``False``
 
@@ -228,4 +225,4 @@
   :Значение: ``True``, если ``1``, иначе ``False``
 
 
-.. _стороны: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L17
+.. _стороны: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L20
