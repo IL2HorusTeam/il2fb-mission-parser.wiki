@@ -38,8 +38,8 @@ This wiki provides some information about the project in Russian.
 #. [[Секция Wing]]
 #. [[Секция Flight info]]
 #. [[Секция Flight route]]
-#. [[Комментарии в файле миссии]]
 #. [[Парсер файла миссии]]
+#. [[Комментарии в файле миссии]]
 #. [[Демонстрация библиотеки]]
 
 

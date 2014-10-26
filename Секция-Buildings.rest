@@ -15,25 +15,22 @@
 
   {
       'buildings': [
-          {
-              'belligerent': <constant 'Belligerents.red'>,
-              'id': '0_bld',
-              'code': 'Tent_Pyramid_US',
-              'pos': {
-                  'y': 57962.08,
-                  'x': 43471.34,
-              },
-              'rotation_angle': 630.00,
-          },
+          Building(
+              id='0_bld',
+              belligerent=Belligerents.red,
+              code='Tent_Pyramid_US',
+              pos=Point2D(43471.34, 57962.08),
+              rotation_angle=630.00,
+          ),
       ],
   }
 
-**Описание**:
+Конечным результатом работы парсера является словарь с элементом ``buildings``,
+который содержит список зданий.
 
-Конечным результатом работы парсера является словарь с одним единственным
-элементом, доступ к которому осуществляется посредством ключа ``buildings``.
-Значением является список словарей, где каждый словарь описывает отдельное
-здание.
+Здания описываются `структурой Building`_.
+
+**Описание параметорв**:
 
 ``0_bld``
   Идентификатор объекта, который был выдан полным редактором миссий. Содержит
@@ -81,4 +78,5 @@
   :Значение: исходное значение, преобразованное в вещественное число
 
 
-.. _стороны: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L17
+.. _структурой Building: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L61
+.. _стороны: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L20
