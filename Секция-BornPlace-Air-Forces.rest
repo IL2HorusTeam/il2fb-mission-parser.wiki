@@ -18,15 +18,14 @@
 .. code-block:: python
 
   {
-      'homebase_air_forces_1': [
+      'home_base_air_forces_1': [
           <constant 'AirForces.luftwaffe'>,
           <constant 'AirForces.vvs_rkka'>,
       ],
   }
 
-Конечным результатом работы парсера является словарь с одним единственным
-элементом, доступ к которому осуществляется посредством ключа
-``homebase_air_forces_N``, где ``N`` - исходный номер авиабазы.
-Значением является список `ВВС`_.
+Конечным результатом работы парсера является словарь с элементом
+``home_base_air_forces_N``, где ``N`` - порядковый номер авиабазы. Значением
+элемента является список `ВВС`_.
 
-.. _ВВС: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L89
+.. _ВВС: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L94
