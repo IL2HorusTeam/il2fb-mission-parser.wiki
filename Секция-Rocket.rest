@@ -17,44 +17,34 @@
 
   {
       'rockets': [
-          {
-              'belligerent': <constant 'Belligerents.blue'>,
-              'id': "0_Rocket",
-              'code': "Fi103_V1_ramp",
-              'pos': {
-                  'x': 84141.38,
-                  'y': 114216.82,
-              },
-              'rotation_angle': 360.00,
-              'delay': 60.0,
-              'count': 10,
-              'period': 80.0,
-              'destination': {
-                  'x': 83433.91,
-                  'y': 115445.49,
-              },
-          },
-          {
-              'belligerent': <constant 'Belligerents.blue'>,
-              'id': "1_Rocket",
-              'code': "Fi103_V1_ramp",
-              'pos': {
-                  'x': 84141.38,
-                  'y': 114216.82,
-              },
-              'rotation_angle': 360.00,
-              'delay': 60.0,
-              'count': 10,
-              'period': 80.0,
-              'destination': None,
-          },
+          Rocket(
+              id='0_Rocket',
+              code='Fi103_V1_ramp',
+              belligerent=Belligerents.blue,
+              pos=Point2D(84141.38, 114216.82),
+              rotation_angle=360.00,
+              delay=60.0,
+              count=10,
+              period=80.0,
+              destination=Point2D(83433.91, 115445.49),
+          ),
+          Rocket(
+              id='1_Rocket',
+              code='Fi103_V1_ramp',
+              belligerent=Belligerents.blue,
+              pos=Point2D(84141.38, 114216.82),
+              rotation_angle=360.00,
+              delay=60.0,
+              count=10,
+              period=80.0,
+              destination=None,
+          ),
       ],
   }
 
 
-Конечным результатом работы парсера является словарь с одним единственным
-элементом, доступ к которому осуществляется посредством ключа ``rockets``.
-Значением является список словарей, где каждый словарь описывает отдельную
+Конечным результатом работы парсера является словарь с элементом ``rockets``,
+который содержит список словарей, где каждый словарь описывает отдельную
 ракету.
 
 Строки могут иметь 2 дополнительных пареметра: X и Y координаты точки
@@ -142,4 +132,4 @@
   :Значение: исходное значение, преобразованное в вещественное число
 
 
-.. _стороны: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L17
+.. _стороны: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L20
