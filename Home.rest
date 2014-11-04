@@ -1,28 +1,27 @@
 `il2fb-mission-parser` wiki
 ===========================
 
-This wiki provides some information about the project in Russian.
-
-  **Note**: `Read the docs`_ to get full information in English.
-
--------------------------------------------------------------------------------
-
-Вики проекта `il2fb-mission-parser`
-===================================
-
-|Build Status| |Coverage Status|
 |PyPi package| |PyPi downloads| |Docs| |License|
+
+|Build Status| |Coverage Status| |Health| |Code Review| |Requirements|
+
+.. list-table::
+   :header-rows: 1
+
+   * - Note
+     - Примечание
+   * - This wiki provides some information about the project in Russian.
+       `Read the docs`_ to get full information in English.
+     - Эта Вики содержит некоторую информацию о проекте на русском языке. Для
+       получения полной информации посетите англоязычную версию на
+       `read the docs`_.
 
 
 ``il2fb-mission-parser`` — это бесплатная Python библиотека для разбора файлов
 миссий авиасимулятора ИЛ-2 ЗС. Библиотека позволяет преобразовывать файлы
 миссии с замысловатым форматом в опрятные Python-объекты.
 
-  **Заметка**: Эта Вики содержит некоторую информацию о проекте на русском
-  языке. Для получения полной информации посетите англоязычную версию на
-  `read the docs`_.
-
-  **Заметка**: Если Вы не знакомы с миссиями, можете
+  **Примечание**: Если Вы не знакомы с миссиями, можете
   `взглянуть на их примеры <https://github.com/IL2HorusTeam/il2fb-mission-parser/tree/b3424b40e1ff69018c75591214f4755943fe6491/tests/data>`_.
 
 Библиотека `доступна на PyPI <https://pypi.python.org/pypi/il2fb-mission-parser/>`_
@@ -80,6 +79,15 @@ This wiki provides some information about the project in Russian.
 .. |Docs| image:: https://readthedocs.org/projects/il-2-missions-parser/badge/?version=latest&style=flat
    :target: `read the docs`_
 .. |License| image:: https://img.shields.io/badge/license-LGPLv3-brightgreen.svg?style=flat
-   :target: http://badge.fury.io/py/il2fb-mission-parser/
+   :target: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/LICENSE
+.. |Health| image:: https://landscape.io/github/IL2HorusTeam/il2fb-mission-parser/master/landscape.png?style=flat
+   :target: https://landscape.io/github/IL2HorusTeam/il2fb-mission-parser/master
+   :alt: Code Health
+.. |Code Review| image:: https://www.codacy.com/project/badge/4c79f2cb39234620bce5d4c49a54be52
+    :target: https://www.codacy.com/public/IL2HorusTeam/il2fbmissionparser/dashboard
+    :alt: Codacy Code Review
+.. |Requirements| image:: https://requires.io/github/IL2HorusTeam/il2fb-mission-parser/requirements.svg?branch=master&style=flat
+    :target: https://requires.io/github/IL2HorusTeam/il2fb-mission-parser/requirements/?branch=master
+    :alt: Requirements Status
 
 .. _read the docs: http://il-2-missions-parser.readthedocs.org/en/latest/
