@@ -5,21 +5,41 @@ This wiki provides some information about the project in Russian.
 
   **Note**: `Read the docs`_ to get full information in English.
 
------
+-------------------------------------------------------------------------------
 
 Вики проекта `il2fb-mission-parser`
 ===================================
 
-Эта Вики содержит некоторую информацию о проекте на русском языке.
+|Build Status| |Coverage Status|
+|PyPi package| |PyPi downloads| |Docs| |License|
 
-  **Заметка**: Для получения полной информации посетите англоязычную версию на
+
+``il2fb-mission-parser`` это бесплатная Python библиотека для разбора файлов
+миссий авиасимулятора ИЛ-2 ЗС. Библиотека позволяет преобразовывать файлы
+миссии с замысловатым форматом в опрятные Python-объекты.
+
+  **Заметка**: Эта Вики содержит некоторую информацию о проекте на русском
+  языке. Для получения полной информации посетите англоязычную версию на
   `read the docs`_.
 
-Если Вас интересует только полный разбор миссий, переходите к странице
-[[Парсер файла миссии]].
+  **Заметка**: Если Вы не знакомы с миссиями, можете
+  `взглянуть на их примеры <https://github.com/IL2HorusTeam/il2fb-mission-parser/tree/b3424b40e1ff69018c75591214f4755943fe6491/tests/data>`_.
 
-В остальном Вы можете использовать данную Вики как энциклопедию или
-путиводитель по секциям файла миссии в Ил-2 ЗС.
+Библиотека `доступна на PyPI <https://pypi.python.org/pypi/il2fb-mission-parser/>`_
+и для её установки достаточно выполнить:
+
+.. code-block:: bash
+
+  $ pip install il2fb-mission-parser
+
+Если Вас интересует только полный разбор миссий, переходите к странице
+[[парсера файла миссии|Парсер файла миссии]]. В остальном Вы можете
+использовать данную Вики как энциклопедию или путиводитель по секциям файла
+миссии в Ил-2 ЗС.
+
+Так же библиотека [[имеет демонстрационную страницу|Демонстрация библиотеки]],
+на которой можно наглядно увидеть результат разбора миссии.
+
 
 Содержание
 ^^^^^^^^^^
@@ -48,5 +68,18 @@ This wiki provides some information about the project in Russian.
 #. [[Комментарии в файле миссии]]
 #. [[Демонстрация библиотеки]]
 
+
+.. |Build Status| image:: http://img.shields.io/travis/IL2HorusTeam/il2fb-mission-parser.svg?style=flat&branch=master
+   :target: https://travis-ci.org/IL2HorusTeam/il2fb-mission-parser
+.. |Coverage Status| image:: http://img.shields.io/coveralls/IL2HorusTeam/il2fb-mission-parser.svg?style=flat&branch=master
+   :target: https://coveralls.io/r/IL2HorusTeam/il2fb-mission-parser?branch=master
+.. |PyPi package| image:: http://img.shields.io/pypi/v/il2fb-mission-parser.svg?style=flat
+   :target: http://badge.fury.io/py/il2fb-mission-parser/
+.. |PyPi downloads| image:: http://img.shields.io/pypi/dm/il2fb-mission-parser.svg?style=flat
+   :target: https://crate.io/packages/il2fb-mission-parser/
+.. |Docs| image:: https://readthedocs.org/projects/il-2-missions-parser/badge/?version=latest&style=flat
+   :target: `read the docs`_
+.. |License| image:: https://img.shields.io/badge/license-LGPLv3-brightgreen.svg?style=flat
+   :target: http://badge.fury.io/py/il2fb-mission-parser/
 
 .. _read the docs: http://il-2-missions-parser.readthedocs.org/en/latest/
