@@ -14,7 +14,7 @@ This wiki provides some information about the project in Russian.
 |PyPi package| |PyPi downloads| |Docs| |License|
 
 
-``il2fb-mission-parser`` это бесплатная Python библиотека для разбора файлов
+``il2fb-mission-parser`` — это бесплатная Python библиотека для разбора файлов
 миссий авиасимулятора ИЛ-2 ЗС. Библиотека позволяет преобразовывать файлы
 миссии с замысловатым форматом в опрятные Python-объекты.
 
