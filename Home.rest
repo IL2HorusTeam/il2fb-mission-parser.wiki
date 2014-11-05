@@ -1,6 +1,3 @@
-`il2fb-mission-parser` wiki
-===========================
-
 |PyPi package| |PyPi downloads| |Docs| |License|
 
 |Build Status| |Coverage Status| |Health| |Code Review| |Requirements|
