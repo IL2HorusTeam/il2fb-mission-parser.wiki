@@ -1,0 +1,9 @@
+Установка
+=========
+
+Библиотека `доступна на PyPI <https://pypi.python.org/pypi/il2fb-mission-parser/>`_
+и для её установки достаточно выполнить:
+
+.. code-block:: bash
+
+  $ pip install il2fb-mission-parser
