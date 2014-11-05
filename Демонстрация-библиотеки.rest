@@ -1,4 +1,4 @@
-  **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/demo>`_
+  **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/demo.html>`_
 
 Так как структуру и содержание разультата работы парсера довольно сложно
 описать словами, то для наглядности была создана демонстрационная страница

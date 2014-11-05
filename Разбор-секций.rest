@@ -12,7 +12,11 @@
   **Примечание**: Если Вы не знакомы с файлами миссий, можете
   `взглянуть на их примеры <https://github.com/IL2HorusTeam/il2fb-mission-parser/tree/b3424b40e1ff69018c75591214f4755943fe6491/tests/data>`_.
 
-  **Примечание**: Format of mission files can be very tricky in some sections and original key names may be misleading. We made our best to adopt strange things for normal humans, but some questions still may appear in your mind. Get ready!
+  **Примечание**: формат данных в некоторых секциях может быть достаточно
+  сложным для понимания, а оригинальные названия секций и параметров могут
+  сбивать с толку. Мы сделали все возможное, чтобы сделать странные вещи
+  понятными для обычных людей, но все равно у Вас могут возникать различные
+  вопросы. Так что приготовьтесь к сюрпризам!
 
 
 Содержание
