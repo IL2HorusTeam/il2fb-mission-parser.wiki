@@ -1,3 +1,5 @@
+  **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/section-parsing.html>`_
+
 Файл миссии состоит из множества секций. Некоторые секции могут быть
 необязательными. Некоторые секции требуют наличия других секций. Также
 количество секций и формат их содержимого может отличаться в зависимости от
@@ -9,6 +11,8 @@
 
   **Примечание**: Если Вы не знакомы с файлами миссий, можете
   `взглянуть на их примеры <https://github.com/IL2HorusTeam/il2fb-mission-parser/tree/b3424b40e1ff69018c75591214f4755943fe6491/tests/data>`_.
+
+  **Примечание**: Format of mission files can be very tricky in some sections and original key names may be misleading. We made our best to adopt strange things for normal humans, but some questions still may appear in your mind. Get ready!
 
 
 Содержание

@@ -1,2 +1,3 @@
+  **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/usage.html>`_
 
   **TODO:**

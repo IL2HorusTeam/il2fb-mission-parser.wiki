@@ -1,3 +1,6 @@
+  **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/comments-in-missions.html>`_
+
+
 Как известно, многие создатели миссий делают для себя различные комментарии в
 самом файле. При этом для определения комментария используются различные
 разделители.

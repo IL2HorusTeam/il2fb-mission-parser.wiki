@@ -9,9 +9,8 @@
      - Примечание
    * - This wiki provides some information about the project in Russian.
        `Read the docs`_ to get full information in English.
-     - Эта Вики содержит некоторую информацию о проекте на русском языке. Для
-       получения полной информации посетите англоязычную версию на
-       `read the docs`_.
+     - Эта Вики содержит русскоязычную документацию. Для получения полной
+       информации посетите англоязычную версию на `read the docs`_.
 
 
 ``il2fb-mission-parser`` — это бесплатная Python библиотека для разбора файлов
