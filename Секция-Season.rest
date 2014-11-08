@@ -1,7 +1,7 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/season.html>`_
 
 Класс ``il2fb.parsers.mission.parsers.SeasonParser`` отвечает за разбор секции
-``SEASON``. Она описывает дату в миссии и содержит 3 пары ключ-значения, каждую
+``SEASON``. Она описывает дату в миссии и содержит 3 пары ключ-значение, каждую
 на отдельной строке. Они описывают год, месяц и день соответственно.
 
 Парсер возвращает словарь с объектом класса ``datetime.date``, который доступен
