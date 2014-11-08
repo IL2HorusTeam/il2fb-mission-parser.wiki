@@ -70,14 +70,14 @@ scouting
 ^^^^^^^^
 
 Словарь с описанием условий разведки из [[секции MDS|Секция MDS]]. Также может
-содержать список самолетов-разведчиков отдельно для каждой из армий
+содержать список самолетов-разведчиков отдельно для каждой армии
 (см. [[Секция MDS_Scouts]]).
 
 
 respawn_time
 ^^^^^^^^^^^^
 
-Содержит результат разбора [[секции RespawnTime|Секция RespawnTime]]
+Содержит результат разбора [[секции RespawnTime|Секция RespawnTime]].
 
 
 radar
@@ -135,8 +135,8 @@ home_bases
 
 Список аэродромов, определенных в [[секциях BornPlace|Секция BornPlace]].
 Аэродромы также хранят информацию о разрешенных ВВС из
-[[секций BornPlace-Air-Forces|Секция BornPlace-Air-Forces]] и о разрешенных
-самолетах из [[секций BornPlace-Aircrafts|Секция BornPlace-Aircrafts]].
+[[секций BornPlace Air Forces|Секция BornPlace Air Forces]] и о разрешенных
+самолетах из [[секций BornPlace Aircrafts|Секция BornPlace Aircrafts]].
 
 
 stationary
