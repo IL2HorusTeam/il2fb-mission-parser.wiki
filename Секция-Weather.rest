@@ -59,5 +59,6 @@
   :Путь: ``weather.turbulence``
   :Тип: сложная константа `turbulence`_
 
+
 .. _gust: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/weather.py#L21
 .. _turbulence: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/weather.py#L28
