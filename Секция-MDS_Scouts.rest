@@ -1,6 +1,6 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/mds_scouts.html>`_
 
-Класс ``il2fb.parsers.mission.sections.mds_scouts.MDSScoutsSectionParser``
+Класс ``il2fb.parsers.mission.sections.mds.MDSScoutsSectionParser``
 отвечает за разбор секций, имена которых начинаются с префикса ``MDS_Scouts_``.
 Эти секции задают списки самолетов, которые могут использоваться как
 разведчики.

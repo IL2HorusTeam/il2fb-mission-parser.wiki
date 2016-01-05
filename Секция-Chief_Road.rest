@@ -1,6 +1,6 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/chief-road.html>`_
 
-Класс ``il2fb.parsers.mission.sections.chief_road.ChiefRoadSectionParser``
+Класс ``il2fb.parsers.mission.sections.chiefs.ChiefRoadSectionParser``
 отвечает за разбор секции ``N_Chief_Road``. Каждый объект, что описан в
 [[секции Chiefs|Секция Chiefs]], имеет свой собственный маршрут. Каждый маршрут
 описан в отдельной секции ``N_Chief_Road``, где ``N`` — порядковый номер внутри
@@ -59,7 +59,8 @@
 автоматически полным редактором миссий.
 
 Конечным результатом работы парсера является словарь с элементом
-``route_N_Chief``, который содержит список `точек маршрута`_.
+``route_N_Chief``, который содержит список точек маршрута
+``il2fb.parsers.mission.sections.chiefs.GroundRoutePoint``.
 
 Точки, созданные вручную, имеют 6 пареметров, в то время как точки, созданные
 автоматически, — всего 3. Последняя точка задается пользователем. Не смотря на
@@ -151,6 +152,3 @@
 :Значение:
   ``True``, если точка определяет начало секции, ``False``, если это
   промежуточная или последняя точка
-
-
-.. _точек маршрута: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L46

@@ -335,8 +335,8 @@
   :Значение: исходная строка
 
 
-.. _список ВВС: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L94
+.. _список ВВС: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L108
 .. _ВВС: `список ВВС`_
 
-.. _навыки: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/__init__.py#L28
+.. _навыки: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/__init__.py#L20
 .. _Полк: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L268
