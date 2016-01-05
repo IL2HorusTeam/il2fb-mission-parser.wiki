@@ -1,8 +1,8 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/main.html>`_
 
-Класс ``il2fb.parsers.mission.parsers.MainParser`` отвечает за разбор
-секции ``MAIN``. Эта секция содержит ключеные параметры миссии, которые заданы
-с помощью пар ключ-значение. Каждая пара задается на отдельной строке.
+Класс ``il2fb.parsers.mission.sections.main.MainSectionParser`` отвечает за
+разбор секции ``MAIN``. Эта секция содержит ключеные параметры миссии, которые
+заданы с помощью пар ключ-значение. Каждая пара задается на отдельной строке.
 
 Пример секции:
 

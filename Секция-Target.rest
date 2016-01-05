@@ -1,7 +1,8 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/target.html>`_
 
-Класс ``il2fb.parsers.mission.parsers.TargetParser``  отвечает за разбор секции
-``Target``. Каждая строка в этой секции описывает отдельную цель в миссии.
+Класс ``il2fb.parsers.mission.sections.target.TargetSectionParser``  отвечает
+за разбор секции ``Target``. Каждая строка в этой секции описывает отдельную
+цель в миссии.
 
 
 Пример секции::

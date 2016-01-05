@@ -1,8 +1,9 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/bornplace.html>`_
 
 
-Класс ``il2fb.parsers.mission.parsers.BornPlaceParser`` отвечает за разбор
-секции ``BornPlace``. Каждая строка в этой секции описывает отдельную авиабазу.
+Класс ``il2fb.parsers.mission.sections.born_place.BornPlaceSectionParser``
+отвечает за разбор секции ``BornPlace``. Каждая строка в этой секции описывает
+отдельную авиабазу.
 
 Пример секции::
 

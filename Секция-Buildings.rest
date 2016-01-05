@@ -1,8 +1,9 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/buildings.html>`_
 
 
-Класс ``il2fb.parsers.mission.parsers.BuildingsParser`` отвечает за разбор
-секции ``Buildings``. Каждая строка в этой секции описывает отдельное здание.
+Класс ``il2fb.parsers.mission.sections.buildings.BuildingsSectionParser``
+отвечает за разбор секции ``Buildings``. Каждая строка в этой секции описывает
+отдельное здание.
 
 Пример секции::
 

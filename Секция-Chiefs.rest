@@ -1,8 +1,9 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/chiefs.html>`_
 
-Класс ``il2fb.parsers.mission.parsers.ChiefsParser`` отвечает за разбор секции
-``Chiefs``. Она описывает движущиеся объекты или их группы. Каждое описание
-находится на отдельной строке. Существует 4 типа движущихся объектов:
+Класс ``il2fb.parsers.mission.sections.chiefs.ChiefsSectionParser`` отвечает за
+разбор секции ``Chiefs``. Она описывает движущиеся объекты или их группы.
+Каждое описание находится на отдельной строке. Существует 4 типа движущихся
+объектов:
 
 #. транспорт;
 #. бронетранспорт;

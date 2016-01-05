@@ -1,8 +1,8 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/weather.html>`_
 
-Класс ``il2fb.parsers.mission.parsers.WeatherParser`` отвечает за разбор секции
-``WEATHER``. Она описывает дополнительные погодные условия в миссии и содержит
-пары ключ-значение, каждая на отдельной строке.
+Класс ``il2fb.parsers.mission.sections.weather.WeatherSectionParser`` отвечает
+за разбор секции ``WEATHER``. Она описывает дополнительные погодные условия в
+миссии и содержит пары ключ-значение, каждая на отдельной строке.
 
 Пример секции::
 

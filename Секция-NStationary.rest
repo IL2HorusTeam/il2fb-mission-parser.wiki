@@ -1,9 +1,9 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/nstationary.html>`_
 
 
-Класс ``il2fb.parsers.mission.parsers.NStationaryParser`` отвечает за разбор
-секции ``NStationary``. Каждая строка в этой секции описывает отдельный
-неподвижный объект (здания и постройки к ним не относятся).
+Класс ``il2fb.parsers.mission.sections.nstationary.NStationarySectionParser``
+отвечает за разбор секции ``NStationary``. Каждая строка в этой секции
+описывает отдельный неподвижный объект (здания и постройки к ним не относятся).
 
 Пример секции::
 

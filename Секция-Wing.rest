@@ -1,7 +1,7 @@
-    **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/wing.html>`_
+    **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/flight.html>`_
 
-Класс ``il2fb.parsers.mission.parsers.WingParser`` отвечает за разбор секции
-``Wing``. Она содержит список звеньев, определенных в миссии.
+Класс ``il2fb.parsers.mission.sections.wing.FlightSectionParser`` отвечает за
+разбор секции ``Wing``. Она содержит список звеньев, определенных в миссии.
 
 Каждая строка содержит идентификатор отдельного звена. Идентификатор состоит из
 кода полка или стандартного префикса эскадрильи, индекса эскадрильи и индекса

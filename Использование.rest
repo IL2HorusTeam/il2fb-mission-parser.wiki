@@ -19,8 +19,9 @@
 
 .. code-block:: python
 
-    >>> from il2fb.parsers.mission import parse_mission
-    >>> mission = parse_mission("path/to/your/mission.mis")
+    >>> from il2fb.parsers.mission import MissionParser
+    >>> parser = MissionParser()
+    >>> mission = parser.parse("path/to/your/mission.mis")
 
 После этого ``mission`` будет содержать большой словарь с результатом.
 Вот и все. Вам не нужно больше ничего делать.
@@ -35,9 +36,8 @@
 
 .. code-block:: python
 
-    >>> from il2fb.parsers.mission import parse_mission
     >>> with open("path/to/your/mission.mis") as f:
-    ...     mission = parse_mission(f)
+    ...     mission = parser.parse(f)
 
 Или:
 
@@ -53,15 +53,15 @@
     ...     "  Fuel 100",
     ...     "  weapons default",
     ... ]
-    >>> mission = parse_mission(lines)
+    >>> mission = parser.parse(lines)
 
 
 Использование результата разбора
 --------------------------------
 
 Поскольку результирующий словарь может быть довольно большим и может иметь
-достаточно сложную структуру, рекомендуется использовать библиотеку `t_dict`_
-или `aadict`_ для упрощения доступа к элементам словаря.
+достаточно сложную структуру, рекомендуется использовать библиотеку `t_dict`_,
+`aadict`_ или `SuperDict`_ для упрощения доступа к элементам словаря.
 
 Вы можете сразу переходить к [[описанию формата результата|Парсер-файла-миссии]]
 или продолжить чтение этой главы.
@@ -75,8 +75,8 @@ Python модуль ``il2fb.parsers.mission.parsers``, который содер
 каждой секции в файле миссии. (см. [[Разбор секций]]).
 
 Функция ``parse_mission``, которая использовалась в примерах выше, является
-ссылкой на метод ``il2fb.parsers.mission.parsers.FileParser.parse`` экземпляра
-класса ``il2fb.parsers.mission.parsers.FileParser``. Этот парсер, как
+ссылкой на метод ``il2fb.parsers.mission.parsers.MissionParser.parse`` экземпляра
+класса ``il2fb.parsers.mission.parsers.MissionParser``. Этот парсер, как
 швейцарский нож, объединяет работу всех остальных парсеров в одно целое,
 разбирая весь файл миссии сразу и предоставляет необходимый результат в один
 момент.
@@ -89,12 +89,12 @@ Python модуль ``il2fb.parsers.mission.parsers``, который содер
 --------------------
 
 Каждый парсер, перечисленный в главе [[Разбор секций]] (за исключением
-``FileParser``) наследуется от абстрактного класса
+``MissionParser``) наследуется от абстрактного класса
 ``il2fb.parsers.mission.parsers.SectionParser``. Поэтому каждый из них
 использует общий подход к обработке секций.
 
   **Примечание**: Поскольку эти парсеры созданы для того, чтобы их использовал
-  ``FileParser``, который является однопроходным парсером, то они могут
+  ``MissionParser``, который является однопроходным парсером, то они могут
   обрабатывать строки только поочереди. То, что Вы можете использовать эти
   парсеры для своих целей, — это всего лишь побочный эффект проектирования.
 
@@ -114,8 +114,8 @@ Python модуль ``il2fb.parsers.mission.parsers``, который содер
     ...     "army 1",
     ...     "playerNum 0",
     ... ]
-    >>> from il2fb.parsers.mission.parsers import MainParser
-    >>> p = MainParser()
+    >>> from il2fb.parsers.mission.parsers import MainSectionParser
+    >>> p = MainSectionParser()
     >>> p.start('MAIN')
     True
     >>> for line in lines:
@@ -163,4 +163,5 @@ Python модуль ``il2fb.parsers.mission.parsers``, который содер
 
 
 .. _aadict: https://pypi.python.org/pypi/aadict
+.. _SuperDict: https://pypi.python.org/pypi/SuperDict
 .. _t_dict: https://pypi.python.org/pypi/t_dict

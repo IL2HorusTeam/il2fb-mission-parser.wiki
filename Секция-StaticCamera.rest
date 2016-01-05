@@ -1,9 +1,9 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/static-camera.html>`_
 
 
-Класс ``il2fb.parsers.mission.parsers.StaticCameraParser`` отвечает за разбор
-секции ``StaticCamera``. Каждая строка в этой секции описывает отдельную
-камеру.
+Класс ``il2fb.parsers.mission.sections.static_camera.StaticCameraSectionParser``
+отвечает за разбор секции ``StaticCamera``. Каждая строка в этой секции
+описывает отдельную камеру.
 
 Пример секции::
 

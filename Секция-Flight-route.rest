@@ -1,7 +1,8 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/flight-route.html>`_
 
-Класс ``il2fb.parsers.mission.parsers.FlightRouteParser`` отвечает за разбор
-секций, которые содержат информацию о маршруте отдельного авиационного звена.
+Класс ``il2fb.parsers.mission.sections.wing.FlightRouteSectionParser``
+отвечает за разбор секций, которые содержат информацию о маршруте отдельного
+авиационного звена.
 
 Маршрут сотстоит из отдельных точек, каждая из которых определяется на
 отдельной строке. Строки, начинающиеся с ключевого слова ``TRIGGERS``,

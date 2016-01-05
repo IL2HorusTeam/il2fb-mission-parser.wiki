@@ -1,9 +1,9 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/nstationary.html>`_
 
 
-Класс ``il2fb.parsers.mission.parsers.RocketParser`` отвечает за разбор
-секции ``Rocket``. Каждая строка в этой секции описывает отдельную запускаемую
-ракету.
+Класс ``il2fb.parsers.mission.sections.rocket.RocketSectionParser`` отвечает за
+разбор секции ``Rocket``. Каждая строка в этой секции описывает отдельную
+запускаемую ракету.
 
 Пример секции::
 

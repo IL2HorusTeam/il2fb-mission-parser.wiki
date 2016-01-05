@@ -1,6 +1,6 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/respawn-time.html>`_
 
-Класс ``il2fb.parsers.mission.parsers.RespawnTimeParser`` отвечает за разбор
+Класс ``il2fb.parsers.mission.sections.respawn_time.RespawnTimeSectionParser`` отвечает за разбор
 секции ``RespawnTime``. Эта секция определяет время восстановления статических
 объектов разных типов.
 
