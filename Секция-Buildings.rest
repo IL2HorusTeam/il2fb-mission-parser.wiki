@@ -29,7 +29,8 @@
 Конечным результатом работы парсера является словарь с элементом ``buildings``,
 который содержит список зданий.
 
-Здания описываются `структурой Building`_.
+Здания описываются структурой
+``il2fb.parsers.mission.sections.buildings.Building``.
 
 
 **Описание параметорв**:
@@ -80,5 +81,4 @@
   :Значение: исходное значение, преобразованное в вещественное число
 
 
-.. _структурой Building: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L61
 .. _стороны: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L21
