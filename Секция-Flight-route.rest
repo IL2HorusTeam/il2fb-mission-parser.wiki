@@ -153,7 +153,8 @@
   )
 
 
-Точки взлета описываются с помощью `структур FlightRouteTakeoffPoint`_.
+Точки взлета описываются с помощью
+``il2fb.parsers.mission.sections.wing.FlightRouteTakeoffPoint``.
 
 Рассмотрим определенные строки:
 
@@ -276,9 +277,10 @@
   )
 
 
-Точки патрулирования описываются с помощью `структур FlightRoutePatrolPoint`_.
+Точки патрулирования описываются с помощью
+``il2fb.parsers.mission.sections.wing.FlightRoutePatrolPoint``.
 В остальных случаях (точки нормального полета и артиллерийской корректировки)
-используется `структура FlightRoutePoint`_.
+используется ``il2fb.parsers.mission.sections.wing.FlightRoutePoint``.
 
 Рассмотрим определенные строки:
 
@@ -421,7 +423,8 @@
   ]
 
 
-Точки атаки описываются с помощью `структур FlightRouteAttackPoint`_.
+Точки атаки описываются с помощью
+``il2fb.parsers.mission.sections.wing.FlightRouteAttackPoint``.
 
 Рассмотрим вторую строку:
 
@@ -518,7 +521,7 @@
   )
 
 Точки посадки не имеют особых параметров и описываются с помощью
-`структур FlightRoutePoint`_.
+``il2fb.parsers.mission.sections.wing.FlightRoutePoint``.
 
 Описание:
 
@@ -569,12 +572,6 @@
 Примечания:
 
 .. [#] Только для точек патрулирования.
-
-.. _структура FlightRoutePoint: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L187
-.. _структур FlightRoutePoint: `структура FlightRoutePoint`_
-.. _структур FlightRouteTakeoffPoint: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L204
-.. _структур FlightRoutePatrolPoint: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L215
-.. _структур FlightRouteAttackPoint: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/il2fb/parsers/mission/structures.py#L233
 
 .. _типы точек маршрута: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/flight.py#L21
 .. _авиационные построения: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/flight.py#L11

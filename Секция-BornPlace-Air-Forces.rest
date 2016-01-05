@@ -1,7 +1,7 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/bornplace-air-forces.html>`_
 
 
-Класс ``il2fb.parsers.mission.sections.born_place_air_forces.BornPlaceAirForcesSectionParser``
+Класс ``il2fb.parsers.mission.sections.born_place.BornPlaceAirForcesSectionParser``
 отвечает за разбор секции ``BornPlaceCountriesN``, где ``N`` — порядковый номер
 авиабазы. Эта секция описывает список ВВС, которые доступны на авиабазе №N.
 
@@ -19,8 +19,8 @@
 
   {
       'home_base_air_forces_1': [
-          <constant 'AirForces.luftwaffe'>,
-          <constant 'AirForces.vvs_rkka'>,
+          AirForces.luftwaffe,
+          AirForces.vvs_rkka,
       ],
   }
 

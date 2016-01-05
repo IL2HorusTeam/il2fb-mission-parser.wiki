@@ -16,11 +16,11 @@
 
   {
       'markers': [
-          {
-              'id': "FrontMarker0",
-              'belligerent': Belligerents.red,
-              'pos': Point2D(7636.65, 94683.02),
-          },
+          FrontMarker(
+              id="FrontMarker0",
+              belligerent=Belligerents.red,
+              pos=Point2D(7636.65, 94683.02),
+          ),
       ],
   }
 

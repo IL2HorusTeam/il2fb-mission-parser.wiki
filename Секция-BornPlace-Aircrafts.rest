@@ -1,7 +1,7 @@
     **Note**: `English version <http://il-2-missions-parser.readthedocs.org/en/latest/parsers/bornplace-aircrafts.html>`_
 
 
-Класс ``il2fb.parsers.mission.sections.born_place_aircrafts.BornPlaceAircraftsSectionParser``
+Класс ``il2fb.parsers.mission.sections.born_place.BornPlaceAircraftsSectionParser``
 отвечает за разбор секции ``BornPlaceN``, где ``N`` — порядковый номер
 авиабазы. Эта секция описывает самолеты, которые доступны на авиабазе №N.
 
