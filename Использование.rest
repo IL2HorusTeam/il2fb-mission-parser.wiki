@@ -71,15 +71,12 @@
 -----------
 
 Давайте поговорим о том, что происходит выше. Эта библиотека предоставляет
-Python модуль ``il2fb.parsers.mission.parsers``, который содержит парсеры для
+Python модуль ``il2fb.parsers.mission.sections``, который содержит парсеры для
 каждой секции в файле миссии. (см. [[Разбор секций]]).
 
-Функция ``parse_mission``, которая использовалась в примерах выше, является
-ссылкой на метод ``il2fb.parsers.mission.parsers.MissionParser.parse`` экземпляра
-класса ``il2fb.parsers.mission.parsers.MissionParser``. Этот парсер, как
-швейцарский нож, объединяет работу всех остальных парсеров в одно целое,
-разбирая весь файл миссии сразу и предоставляет необходимый результат в один
-момент.
+``il2fb.parsers.mission.parsers.MissionParser``, как швейцарский нож,
+объединяет работу всех остальных парсеров в одно целое, разбирая весь файл
+миссии сразу и предоставляет необходимый результат в один момент.
 
 Так же вы можете использовать любой другой парсер по отдельности для своих
 целей (см. секцию ниже).
@@ -90,7 +87,7 @@ Python модуль ``il2fb.parsers.mission.parsers``, который содер
 
 Каждый парсер, перечисленный в главе [[Разбор секций]] (за исключением
 ``MissionParser``) наследуется от абстрактного класса
-``il2fb.parsers.mission.parsers.SectionParser``. Поэтому каждый из них
+``il2fb.parsers.mission.sections.SectionParser``. Поэтому каждый из них
 использует общий подход к обработке секций.
 
   **Примечание**: Поскольку эти парсеры созданы для того, чтобы их использовал
@@ -114,7 +111,7 @@ Python модуль ``il2fb.parsers.mission.parsers``, который содер
     ...     "army 1",
     ...     "playerNum 0",
     ... ]
-    >>> from il2fb.parsers.mission.parsers import MainSectionParser
+    >>> from il2fb.parsers.mission.sections.main import MainSectionParser
     >>> p = MainSectionParser()
     >>> p.start('MAIN')
     True
