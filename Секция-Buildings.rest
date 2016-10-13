@@ -21,7 +21,7 @@
               belligerent=Belligerents.red,
               code='Tent_Pyramid_US',
               pos=Point2D(43471.34, 57962.08),
-              rotation_angle=630.00,
+              rotation_angle=270.00,
           ),
       ],
   }
@@ -78,7 +78,7 @@
 
   :Путь: ``rotation_angle``
   :Тип: ``float``
-  :Значение: исходное значение, преобразованное в вещественное число
+  :Значение: исходное значение, преобразованное в вещественное число и взятое по модулю 360
 
 
 .. _стороны: https://github.com/IL2HorusTeam/il2fb-commons/blob/master/il2fb/commons/organization.py#L21
