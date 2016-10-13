@@ -205,7 +205,7 @@
     Таким образом, чем выше находится разведчик, тем большую площать он может
     обозревать.
 
-.. image:: https://raw.githubusercontent.com/IL2HorusTeam/il2fb-mission-parser/master/docs/parsers/images/scout_delta_height_alpha.png
+.. image:: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/docs/sections/images/scout_delta_height_alpha.png?raw=true
     :alt: Пояснение высоты и угла обнаружения
     :align: center
 
