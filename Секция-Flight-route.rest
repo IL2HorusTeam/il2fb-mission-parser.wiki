@@ -119,7 +119,7 @@
 нормальное размещение самолетов, размещение парами и в линию. При использовании
 последних 2-х самолеты взлетают сразу в направлении следующей точки маршрута.
 
-.. image:: https://raw.githubusercontent.com/IL2HorusTeam/il2fb-mission-parser/master/docs/parsers/images/take-off_direction.png
+.. image:: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/docs/sections/images/take-off_direction.png?raw=true
     :alt: Направление взлета
     :align: center
 
@@ -240,7 +240,7 @@
 (направление в первой точке шаблона), размер стороны шаблона (в км) и разницу
 высот между точками (восходящий или низходящий шаблон).
 
-.. image:: https://raw.githubusercontent.com/IL2HorusTeam/il2fb-mission-parser/master/docs/parsers/images/flight-pattern.png
+.. image:: https://github.com/IL2HorusTeam/il2fb-mission-parser/blob/master/docs/sections/images/flight-pattern.png?raw=true
     :alt: Шаблон полета
     :align: center
 
